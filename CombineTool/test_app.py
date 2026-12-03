@@ -101,3 +101,40 @@ def test_mapper_keeps_devanagari_vowel_signs():
     roman = ("r.srt", b"1\n00:00:01,000 --> 00:00:02,000\nmujhe nahi pata\n", "text/plain")
     data = client.post("/api/map", files={"native_file": native, "roman_file": roman}).json()
     assert data["mapping"] == {"मुझे": "mujhe", "नहीं": "nahi", "पता": "pata"}
+
+
+def test_review_words_lists_each_word_once_in_order():
+    client = _client()
+    client.put("/api/dictionary", json={"entries": [{"key": "ਘਰ", "type": "string", "value": "ghar-ji"}]})
+    srt = "1\n00:00:01,000 --> 00:00:02,000\nਘਰ ਆਓ।\n\n2\n00:00:03,000 --> 00:00:04,000\nघर ਘਰ ਪੰਜਾਬ\n"
+    words = client.post("/api/convert/words", json={"content": srt}).json()["words"]
+    assert [w["word"] for w in words] == ["ਘਰ", "ਆਓ", "घर", "ਪੰਜਾਬ"]
+    by_word = {w["word"]: w for w in words}
+    assert by_word["ਘਰ"] == {"word": "ਘਰ", "lang": "pa", "roman": "ghar-ji", "source": "dictionary", "count": 2}
+    assert by_word["घर"]["lang"] == "hi" and by_word["घर"]["source"] == "rules"
+    assert by_word["ਪੰਜਾਬ"]["source"] == "built-in"
+    only_hi = client.post("/api/convert/words", json={"content": srt, "lang": "hi"}).json()["words"]
+    assert [w["word"] for w in only_hi] == ["घर"]
+
+
+def test_add_words_follows_dictionary_rules():
+    client = _client()
+    client.put("/api/dictionary", json={"entries": [{"key": "ਘਰ", "type": "string", "value": "ghar"}]})
+    reply = client.post("/api/dictionary/add", json={"entries": [
+        {"key": "ਆਓ", "value": "  aao  "},     # new: added, spaces tidied
+        {"key": "ਘਰ", "value": "ghar-new"},    # key exists: never overwritten
+        {"key": "ਘਰੋਂ", "value": "ghar"},       # Roman spelling already used
+        {"key": "घर", "value": "ghar-hi"},     # Hindi word: wrong dictionary
+        {"key": "ਜੀ", "value": " "},           # no spelling
+    ]}).json()
+    assert reply["added"] == 1 and reply["count"] == 2
+    assert [s["why"] for s in reply["skipped"]] == [
+        "already in the dictionary", 'Roman word already used by "ਘਰ"',
+        "not written in Gurmukhi", "no Roman spelling"]
+    entries = client.get("/api/dictionary").json()["entries"]
+    assert entries[-1] == {"key": "ਆਓ", "type": "string", "value": "aao"}
+    assert client.post("/api/convert", json={"text": "ਆਓ"}).json()["roman"] == "aao"   # used at once
+    hi = client.post("/api/dictionary/add?lang=hi", json={"entries": [{"key": "घर", "value": "ghar-hi"}]}).json()
+    assert hi["added"] == 1
+    blocked = client.post("/api/dictionary/add", json={"entries": []}, headers={"Origin": "https://evil.example"})
+    assert blocked.status_code == 403

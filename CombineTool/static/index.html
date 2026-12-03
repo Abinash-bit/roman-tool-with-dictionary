@@ -215,7 +215,10 @@
         <section class="pane card">
           <div class="pane-head">
             <span id="convert-out-label">Roman</span>
-            <button type="button" class="btn small" id="convert-copy">Copy</button>
+            <span class="pane-actions">
+              <button type="button" class="btn small" id="convert-review">Review words</button>
+              <button type="button" class="btn small" id="convert-copy">Copy</button>
+            </span>
           </div>
           <div class="convert-out empty" id="convert-out" role="status" aria-live="polite" aria-labelledby="convert-out-label">Roman text appears here.</div>
         </section>
@@ -250,6 +253,40 @@
           </label>
           <button type="button" id="convert-srt" class="btn primary" disabled>Convert and download</button>
           <p id="convert-srt-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="card" id="review" hidden>
+        <div class="card-head">
+          <h3 id="review-title">Review words</h3>
+          <input type="search" id="review-q" class="search small" placeholder="Search native or Roman words" aria-label="Search the word list">
+        </div>
+        <p class="note">Words from <strong id="review-source">this text</strong>, with the Roman spelling the converter
+          gave them. Fix any spelling in the Roman column, tick the words you want, then add them. Each word goes to its
+          own language’s dictionary; words already in a dictionary are not changed here.</p>
+        <div class="actions review-bar">
+          <label class="check"><input type="checkbox" id="review-known"> Show words already in the dictionary</label>
+          <button type="button" id="review-add" class="btn primary" disabled>Add to dictionary</button>
+          <p id="review-status" class="status" role="status" aria-live="polite"></p>
+        </div>
+        <div class="table-wrap">
+          <table class="review-table">
+            <thead>
+              <tr>
+                <th scope="col" class="check-col"><input type="checkbox" id="review-all" aria-label="Select every listed word"></th>
+                <th scope="col">Native word</th>
+                <th scope="col">Roman word</th>
+                <th scope="col">Language</th>
+                <th scope="col" class="num">Times</th>
+                <th scope="col">Spelling from</th>
+              </tr>
+            </thead>
+            <tbody id="review-rows"></tbody>
+          </table>
+        </div>
+        <div class="table-foot">
+          <p id="review-note" class="note"></p>
+          <button type="button" id="review-more" class="btn small" hidden>Show more</button>
         </div>
       </div>
     </section>

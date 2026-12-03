@@ -35,7 +35,10 @@ from fastapi.responses import FileResponse, JSONResponse  # noqa: E402
 from fastapi.staticfiles import StaticFiles  # noqa: E402
 from mapper import decode_srt, map_words  # noqa: E402
 from pydantic import BaseModel, Field  # noqa: E402
-from romanizer import convert, convert_srt, looks_like_srt  # noqa: E402
+from romanizer import convert, convert_srt, convert_word, looks_like_srt  # noqa: E402
+from romanizer.engine import prepare  # noqa: E402
+from romanizer.languages import LANGUAGES as SCRIPTS  # noqa: E402
+from romanizer.languages import detect, select  # noqa: E402
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 STATIC_DIR = os.path.join(BASE_DIR, "static")
@@ -96,6 +99,8 @@ def _body_limit(path: str, method: str) -> int | None:
         return MAX_STORE_BYTES
     if method == "POST" and path == "/api/map":
         return MAX_MAP_BYTES
+    if method == "POST" and path == "/api/dictionary/add":
+        return MAX_CONVERT_BYTES
     if method == "POST" and path.startswith("/api/convert"):
         return MAX_CONVERT_BYTES
     return None
@@ -227,6 +232,68 @@ def clear_dictionary(lang: Language = LangParam):
     return {"count": 0, "savedAt": None}
 
 
+class NewWord(BaseModel):
+    key: str = Field(min_length=1, max_length=5000)
+    value: str = Field(max_length=5000)
+
+
+class AddWordsPayload(BaseModel):
+    entries: list[NewWord] = Field(max_length=MAX_ENTRIES)
+
+
+SCRIPT_NAMES = {"pa": "Gurmukhi", "hi": "Devanagari"}
+_INVISIBLE = dict.fromkeys(map(ord, "​‌‍﻿"))
+
+
+def _compare_key(key: str) -> str:
+    """Keys that look identical count as the same key (as in the editor)."""
+    return unicodedata.normalize("NFC", key).translate(_INVISIBLE).strip()
+
+
+@app.post("/api/dictionary/add")
+def add_to_dictionary(payload: AddWordsPayload, lang: Language = LangParam):
+    """Add new word pairs to one dictionary, e.g. from the converter's word review.
+
+    The same rules as the dictionary editor apply: a key that is already in the
+    dictionary, a Roman spelling another word already uses, or a word in the
+    other language's script is skipped (with the reason), never overwritten.
+    """
+    language = SCRIPTS[lang]
+    with _dictionary_lock:
+        entries, _ = storage.read_dictionary(lang)
+        keys = {_compare_key(entry["key"]) for entry in entries}
+        values = {entry["value"]: entry["key"] for entry in entries if entry["type"] == "string"}
+        added: list[dict[str, Any]] = []
+        skipped: list[dict[str, str]] = []
+        for item in payload.entries:
+            key = unicodedata.normalize("NFC", item.key).strip()
+            value = " ".join(item.value.split())
+            if not value:
+                why = "no Roman spelling"
+            elif detect(key) is not language:
+                why = f"not written in {SCRIPT_NAMES[lang]}"
+            elif _compare_key(key) in keys:
+                why = "already in the dictionary"
+            elif value in values:
+                why = f'Roman word already used by "{values[value]}"'
+            else:
+                added.append({"key": key, "type": "string", "value": value})
+                keys.add(_compare_key(key))
+                values[value] = key
+                continue
+            skipped.append({"key": key, "value": value, "why": why})
+        total = len(entries) + len(added)
+        if total > MAX_ENTRIES:
+            raise HTTPException(413, f"The dictionary can hold at most {MAX_ENTRIES:,} entries.")
+        saved_at = None
+        if added:
+            saved_at = storage.iso_now()
+            storage.write_dictionary(lang, entries + added, saved_at, updated_by=None)
+    if added:
+        _forget_overrides(lang)
+    return {"added": len(added), "skipped": skipped, "count": total, "savedAt": saved_at}
+
+
 # --------------------------------------------------------------------------
 # Subtitle word mapper
 # --------------------------------------------------------------------------
@@ -323,3 +390,56 @@ def convert_srt_file(payload: SrtPayload):
         lang=payload.lang,
     )
     return {"srt": result}
+
+
+class WordsPayload(BaseModel):
+    content: str = Field(max_length=MAX_CONVERT_CHARS)
+    longVowels: bool = False
+    lang: ConvertLanguage = "auto"
+
+
+MAX_REVIEW_WORDS = 20_000
+
+
+@app.post("/api/convert/words")
+def convert_words(payload: WordsPayload):
+    """Every distinct native word in a text or .srt file, with the Roman spelling
+    the converter gives it, so the spellings can be checked and added to the
+    dictionary. Words are listed in the order they first appear.
+
+    source: "dictionary" (spelled by the user's dictionary), "built-in" (the
+    language pack's own word list) or "rules" (worked out by the rules).
+    """
+    text = prepare(payload.content.lstrip("\ufeff"))
+    found: dict[str, dict[str, Any]] = {}
+    truncated = False
+    for language in select(payload.lang):
+        table = _dictionary_table(language.code)
+        for match in language.alphabet.word_re.finditer(text):
+            word = match.group()
+            item = found.get(word)
+            if item:
+                item["count"] += 1
+                continue
+            if len(found) >= MAX_REVIEW_WORDS:
+                truncated = True
+                continue
+            if word in table:
+                source = "dictionary"
+            elif word in language.builtin:
+                source = "built-in"
+            else:
+                source = "rules"
+            found[word] = {
+                "word": word,
+                "lang": language.code,
+                "roman": convert_word(word, long_vowels=payload.longVowels,
+                                      exceptions=table, lang=language.code),
+                "source": source,
+                "count": 1,
+                "at": match.start(),
+            }
+    words = sorted(found.values(), key=lambda item: item["at"])
+    for item in words:
+        del item["at"]
+    return {"words": words, "truncated": truncated}

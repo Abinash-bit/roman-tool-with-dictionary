@@ -3,6 +3,7 @@
  * word overrides; with "Auto" every word is handled by the language of its script. */
 import { api } from "./api.js";
 import { $, toast, triggerDownload } from "./ui.js";
+import { initReview, loadReview } from "./review.js";
 
 const PLACEHOLDER = "Roman text appears here.";
 const EXAMPLES = {
@@ -106,7 +107,8 @@ async function convertSrt() {
     });
     const name = srtFile.name.replace(/\.[^.]+$/, "") + "_Roman.srt";
     triggerDownload(new Blob([data.srt], { type: "text/plain;charset=utf-8" }), name);
-    srtStatus(`Done. Downloaded ${name}.`, "ok");
+    srtStatus(`Done. Downloaded ${name}. Check the words below and add any spelling fixes to the dictionary.`, "ok");
+    loadReview(content, srtFile.name, options(), true);
   } catch (error) {
     srtStatus(`Conversion failed: ${error.message}`, "error");
   } finally {
@@ -115,6 +117,15 @@ async function convertSrt() {
 }
 
 export function initConverter() {
+  initReview({ onAdded: runConvert });
+  $("convert-review").addEventListener("click", () => {
+    const text = $("convert-src").value;
+    if (!text.trim()) {
+      toast("Type or paste some Punjabi or Hindi text first.", "error");
+      return;
+    }
+    loadReview(text, "the text box", options());
+  });
 
   $("convert-src").addEventListener("input", schedule);
   $("convert-long").addEventListener("change", runConvert);

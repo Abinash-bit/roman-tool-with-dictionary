@@ -810,6 +810,18 @@ export async function flushSave() {
   await saveNow();
 }
 
+/** True while the editor holds changes the server does not have yet. */
+export function hasUnsavedChanges() {
+  return revision !== savedRevision;
+}
+
+/** Reload the editor if it shows one of these languages (after words were added elsewhere). */
+export async function reloadDictionary(codes) {
+  if (!codes.includes(lang) || switching) return;
+  editing = -1;
+  await load();
+}
+
 /* ---------- Switching language ---------- */
 
 function storedLanguage() {

@@ -3,7 +3,7 @@
 Punjabi (Gurmukhi) and Hindi (Devanagari) in one simple tool, with no login:
 
 - **Dictionary**: native word → Roman word pairs, subtitle word mapping, import and export. There is one dictionary per language; switch between **Punjabi** and **Hindi** at the top of the tab. A word in the wrong script (for example Gurmukhi in the Hindi dictionary) is refused.
-- **Roman Converter**: Punjabi and/or Hindi text or `.srt` files → casual Roman. With **Auto** each word is handled by the language of its script, so mixed text works; you can also pick Punjabi only or Hindi only.
+- **Roman Converter**: Punjabi and/or Hindi text or `.srt` files → casual Roman. After an `.srt` file is converted (or with **Review words** for pasted text), a table lists every word with its Roman spelling: fix spellings, tick words, and add them to the dictionary in one go. With **Auto** each word is handled by the language of its script, so mixed text works; you can also pick Punjabi only or Hindi only.
 
 One page, two tabs in the top menu. The converter uses each language's dictionary as its word list: every word in the dictionary is spelled the dictionary's way, and other words follow that language's built-in rules (`romanizer/`, taken from Roman-Tool). Fix a spelling in the Dictionary tab and the converter uses it straight away.
 
@@ -64,6 +64,7 @@ PunjabiStudio/
     ├── dictionary.js    Dictionary editor, autosave, import
     ├── export.js        JSON/Excel/Word/CSV/TSV/TXT/MD/HTML/XML export
     ├── convert.js       Roman converter tab
+    ├── review.js        Converter word review: edit spellings, add to the dictionary
     ├── api.js, ui.js    Small helpers
     └── style.css
 ```
@@ -73,9 +74,11 @@ PunjabiStudio/
 | Method | Path | Purpose |
 | --- | --- | --- |
 | `GET` / `PUT` / `DELETE` | `/api/dictionary?lang=pa` | Read, save or clear one dictionary (`lang`: `pa` = Punjabi, default; `hi` = Hindi). |
+| `POST` | `/api/dictionary/add?lang=pa` | `{entries: [{key, value}]}` → `{added, skipped, count}`. Adds new words only; existing keys and already-used Roman spellings are skipped with a reason. |
 | `POST` | `/api/map` | Two `.srt` uploads (`native_file`, `roman_file`) → `{count, mapping}`. |
 | `POST` | `/api/convert` | `{text, longVowels, capitalize, lang}` → `{roman, srt, overrides}`. `lang`: `auto` (default), `pa` or `hi`. |
 | `POST` | `/api/convert/srt` | `{content, longVowels, capitalize, lang}` → `{srt}`. |
+| `POST` | `/api/convert/words` | `{content, longVowels, lang}` → `{words: [{word, lang, roman, source, count}]}`: every distinct word, for the review table. |
 
 ## Tests
 
