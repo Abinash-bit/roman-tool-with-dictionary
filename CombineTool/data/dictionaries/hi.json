@@ -1,0 +1,4543 @@
+{
+  "version": 2,
+  "language": "hi",
+  "savedAt": "2026-12-02T11:29:26+00:00",
+  "updatedBy": null,
+  "entries": [
+    {
+      "key": "मधुर",
+      "type": "string",
+      "value": "madhur"
+    },
+    {
+      "key": "संगीत",
+      "type": "string",
+      "value": "sangit"
+    },
+    {
+      "key": "ख़िज़ाँ",
+      "type": "string",
+      "value": "khizan"
+    },
+    {
+      "key": "के",
+      "type": "string",
+      "value": "ke"
+    },
+    {
+      "key": "मौसम",
+      "type": "string",
+      "value": "mausam"
+    },
+    {
+      "key": "में",
+      "type": "string",
+      "value": "mein"
+    },
+    {
+      "key": "भी",
+      "type": "string",
+      "value": "bhi"
+    },
+    {
+      "key": "बहार",
+      "type": "string",
+      "value": "bahar"
+    },
+    {
+      "key": "की",
+      "type": "string",
+      "value": "ki"
+    },
+    {
+      "key": "नमी",
+      "type": "string",
+      "value": "nami"
+    },
+    {
+      "key": "तो",
+      "type": "string",
+      "value": "to"
+    },
+    {
+      "key": "है",
+      "type": "string",
+      "value": "hai"
+    },
+    {
+      "key": "फ़िज़ा",
+      "type": "string",
+      "value": "fiza"
+    },
+    {
+      "key": "तीरगी",
+      "type": "string",
+      "value": "tirgi"
+    },
+    {
+      "key": "सही",
+      "type": "string",
+      "value": "sahi"
+    },
+    {
+      "key": "दिलों",
+      "type": "string",
+      "value": "dilon"
+    },
+    {
+      "key": "रोशनी",
+      "type": "string",
+      "value": "roshni"
+    },
+    {
+      "key": "जो",
+      "type": "string",
+      "value": "jo"
+    },
+    {
+      "key": "इक",
+      "type": "string",
+      "value": "ik"
+    },
+    {
+      "key": "चराग़",
+      "type": "string",
+      "value": "charag"
+    },
+    {
+      "key": "बुझ",
+      "type": "string",
+      "value": "bujh"
+    },
+    {
+      "key": "गया",
+      "type": "string",
+      "value": "gaya"
+    },
+    {
+      "key": "कई",
+      "type": "string",
+      "value": "kayi"
+    },
+    {
+      "key": "जल",
+      "type": "string",
+      "value": "jal"
+    },
+    {
+      "key": "उठे",
+      "type": "string",
+      "value": "uthe"
+    },
+    {
+      "key": "किसी",
+      "type": "string",
+      "value": "kisi"
+    },
+    {
+      "key": "ने",
+      "type": "string",
+      "value": "ne"
+    },
+    {
+      "key": "थाम",
+      "type": "string",
+      "value": "tham"
+    },
+    {
+      "key": "ली",
+      "type": "string",
+      "value": "li"
+    },
+    {
+      "key": "मशाल",
+      "type": "string",
+      "value": "mashal"
+    },
+    {
+      "key": "लोग",
+      "type": "string",
+      "value": "log"
+    },
+    {
+      "key": "साथ",
+      "type": "string",
+      "value": "sath"
+    },
+    {
+      "key": "चल",
+      "type": "string",
+      "value": "chal"
+    },
+    {
+      "key": "पड़े",
+      "type": "string",
+      "value": "pade"
+    },
+    {
+      "key": "जारी",
+      "type": "string",
+      "value": "jari"
+    },
+    {
+      "key": "पार्श्व",
+      "type": "string",
+      "value": "parshva"
+    },
+    {
+      "key": "बातचीत",
+      "type": "string",
+      "value": "batchit"
+    },
+    {
+      "key": "का",
+      "type": "string",
+      "value": "ka"
+    },
+    {
+      "key": "स्वर",
+      "type": "string",
+      "value": "svar"
+    },
+    {
+      "key": "आ",
+      "type": "string",
+      "value": "aa"
+    },
+    {
+      "key": "जीते",
+      "type": "string",
+      "value": "jite"
+    },
+    {
+      "key": "रहो",
+      "type": "string",
+      "value": "raho"
+    },
+    {
+      "key": "मेरे",
+      "type": "string",
+      "value": "mere"
+    },
+    {
+      "key": "काका",
+      "type": "string",
+      "value": "kaka"
+    },
+    {
+      "key": "तैयारी",
+      "type": "string",
+      "value": "taiyari"
+    },
+    {
+      "key": "फिर",
+      "type": "string",
+      "value": "phir"
+    },
+    {
+      "key": "जी",
+      "type": "string",
+      "value": "ji"
+    },
+    {
+      "key": "हाँ",
+      "type": "string",
+      "value": "haan"
+    },
+    {
+      "key": "जा",
+      "type": "string",
+      "value": "ja"
+    },
+    {
+      "key": "रहा",
+      "type": "string",
+      "value": "raha"
+    },
+    {
+      "key": "हूँ",
+      "type": "string",
+      "value": "hoon"
+    },
+    {
+      "key": "अभी",
+      "type": "string",
+      "value": "abhi"
+    },
+    {
+      "key": "पर",
+      "type": "string",
+      "value": "par"
+    },
+    {
+      "key": "तेरे",
+      "type": "string",
+      "value": "tere"
+    },
+    {
+      "key": "से",
+      "type": "string",
+      "value": "se"
+    },
+    {
+      "key": "एक",
+      "type": "string",
+      "value": "ek"
+    },
+    {
+      "key": "शिकायत",
+      "type": "string",
+      "value": "shikayat"
+    },
+    {
+      "key": "करनी",
+      "type": "string",
+      "value": "karni"
+    },
+    {
+      "key": "थी",
+      "type": "string",
+      "value": "thi"
+    },
+    {
+      "key": "क्या",
+      "type": "string",
+      "value": "kya"
+    },
+    {
+      "key": "हुआ",
+      "type": "string",
+      "value": "hua"
+    },
+    {
+      "key": "ताया",
+      "type": "string",
+      "value": "taya"
+    },
+    {
+      "key": "अमृत",
+      "type": "string",
+      "value": "amrit"
+    },
+    {
+      "key": "कह",
+      "type": "string",
+      "value": "keh"
+    },
+    {
+      "key": "रही",
+      "type": "string",
+      "value": "rahi"
+    },
+    {
+      "key": "वह",
+      "type": "string",
+      "value": "woh"
+    },
+    {
+      "key": "तेरा",
+      "type": "string",
+      "value": "tera"
+    },
+    {
+      "key": "इंतज़ार",
+      "type": "string",
+      "value": "intzar"
+    },
+    {
+      "key": "करती",
+      "type": "string",
+      "value": "karti"
+    },
+    {
+      "key": "रहती",
+      "type": "string",
+      "value": "rehti"
+    },
+    {
+      "key": "और",
+      "type": "string",
+      "value": "aur"
+    },
+    {
+      "key": "तू",
+      "type": "string",
+      "value": "tu"
+    },
+    {
+      "key": "उसे",
+      "type": "string",
+      "value": "use"
+    },
+    {
+      "key": "मिलने",
+      "type": "string",
+      "value": "milne"
+    },
+    {
+      "key": "ही",
+      "type": "string",
+      "value": "hi"
+    },
+    {
+      "key": "नहीं",
+      "type": "string",
+      "value": "nahi"
+    },
+    {
+      "key": "जाता",
+      "type": "string",
+      "value": "jata"
+    },
+    {
+      "key": "निकम्मा",
+      "type": "string",
+      "value": "nikamma"
+    },
+    {
+      "key": "भाई",
+      "type": "string",
+      "value": "bhai"
+    },
+    {
+      "key": "क्यों",
+      "type": "string",
+      "value": "kyun"
+    },
+    {
+      "key": "दुनिया",
+      "type": "string",
+      "value": "duniya"
+    },
+    {
+      "key": "सबसे",
+      "type": "string",
+      "value": "sabse"
+    },
+    {
+      "key": "मुश्किल",
+      "type": "string",
+      "value": "mushkil"
+    },
+    {
+      "key": "काम",
+      "type": "string",
+      "value": "kam"
+    },
+    {
+      "key": "ढूँढना",
+      "type": "string",
+      "value": "dhundhna"
+    },
+    {
+      "key": "उससे",
+      "type": "string",
+      "value": "usse"
+    },
+    {
+      "key": "उसको",
+      "type": "string",
+      "value": "usko"
+    },
+    {
+      "key": "सेटअप",
+      "type": "string",
+      "value": "setap"
+    },
+    {
+      "key": "करना",
+      "type": "string",
+      "value": "karna"
+    },
+    {
+      "key": "जमाना",
+      "type": "string",
+      "value": "jamana"
+    },
+    {
+      "key": "हँसते",
+      "type": "string",
+      "value": "hanste"
+    },
+    {
+      "key": "हुए",
+      "type": "string",
+      "value": "huye"
+    },
+    {
+      "key": "ठीक",
+      "type": "string",
+      "value": "thik"
+    },
+    {
+      "key": "बात",
+      "type": "string",
+      "value": "bat"
+    },
+    {
+      "key": "भई",
+      "type": "string",
+      "value": "bhayi"
+    },
+    {
+      "key": "यह",
+      "type": "string",
+      "value": "yeh"
+    },
+    {
+      "key": "दोनों",
+      "type": "string",
+      "value": "donon"
+    },
+    {
+      "key": "पूरे",
+      "type": "string",
+      "value": "pure"
+    },
+    {
+      "key": "हो",
+      "type": "string",
+      "value": "ho"
+    },
+    {
+      "key": "जाएँ",
+      "type": "string",
+      "value": "jayein"
+    },
+    {
+      "key": "उसके",
+      "type": "string",
+      "value": "uske"
+    },
+    {
+      "key": "बाद",
+      "type": "string",
+      "value": "bad"
+    },
+    {
+      "key": "करने",
+      "type": "string",
+      "value": "karne"
+    },
+    {
+      "key": "लगेगी",
+      "type": "string",
+      "value": "lagegi"
+    },
+    {
+      "key": "आपको",
+      "type": "string",
+      "value": "aapko"
+    },
+    {
+      "key": "कहेगी",
+      "type": "string",
+      "value": "kahegi"
+    },
+    {
+      "key": "घर",
+      "type": "string",
+      "value": "ghar"
+    },
+    {
+      "key": "जम",
+      "type": "string",
+      "value": "jam"
+    },
+    {
+      "key": "बैठ",
+      "type": "string",
+      "value": "baith"
+    },
+    {
+      "key": "ज़ोर",
+      "type": "string",
+      "value": "zor"
+    },
+    {
+      "key": "कर",
+      "type": "string",
+      "value": "kar"
+    },
+    {
+      "key": "हैं",
+      "type": "string",
+      "value": "hain"
+    },
+    {
+      "key": "ओ",
+      "type": "string",
+      "value": "o"
+    },
+    {
+      "key": "इसको",
+      "type": "string",
+      "value": "isko"
+    },
+    {
+      "key": "मैं",
+      "type": "string",
+      "value": "main"
+    },
+    {
+      "key": "अपने",
+      "type": "string",
+      "value": "apne"
+    },
+    {
+      "key": "बस",
+      "type": "string",
+      "value": "bas"
+    },
+    {
+      "key": "अड्डे",
+      "type": "string",
+      "value": "adde"
+    },
+    {
+      "key": "तक",
+      "type": "string",
+      "value": "tak"
+    },
+    {
+      "key": "ले",
+      "type": "string",
+      "value": "le"
+    },
+    {
+      "key": "जाऊँ",
+      "type": "string",
+      "value": "jaun"
+    },
+    {
+      "key": "धीरू",
+      "type": "string",
+      "value": "dhiru"
+    },
+    {
+      "key": "जाएगा",
+      "type": "string",
+      "value": "jayega"
+    },
+    {
+      "key": "हं",
+      "type": "string",
+      "value": "han"
+    },
+    {
+      "key": "चाचा",
+      "type": "string",
+      "value": "chacha"
+    },
+    {
+      "key": "वापिस",
+      "type": "string",
+      "value": "vapis"
+    },
+    {
+      "key": "जाऊँगी",
+      "type": "string",
+      "value": "jaungi"
+    },
+    {
+      "key": "जाने",
+      "type": "string",
+      "value": "jane"
+    },
+    {
+      "key": "दो",
+      "type": "string",
+      "value": "do"
+    },
+    {
+      "key": "कट्टी",
+      "type": "string",
+      "value": "katti"
+    },
+    {
+      "key": "अब्बा",
+      "type": "string",
+      "value": "abba"
+    },
+    {
+      "key": "दिया",
+      "type": "string",
+      "value": "diya"
+    },
+    {
+      "key": "ना",
+      "type": "string",
+      "value": "na"
+    },
+    {
+      "key": "अच्छा",
+      "type": "string",
+      "value": "accha"
+    },
+    {
+      "key": "चलता",
+      "type": "string",
+      "value": "chalta"
+    },
+    {
+      "key": "बेटे",
+      "type": "string",
+      "value": "bete"
+    },
+    {
+      "key": "संभालिए",
+      "type": "string",
+      "value": "sambhaliye"
+    },
+    {
+      "key": "कुड़ियाँ",
+      "type": "string",
+      "value": "kudiyan"
+    },
+    {
+      "key": "जातीं",
+      "type": "string",
+      "value": "jatin"
+    },
+    {
+      "key": "सूटकेस",
+      "type": "string",
+      "value": "sutkes"
+    },
+    {
+      "key": "उठाने",
+      "type": "string",
+      "value": "uthane"
+    },
+    {
+      "key": "आवाज़",
+      "type": "string",
+      "value": "aavaz"
+    },
+    {
+      "key": "यहीं",
+      "type": "string",
+      "value": "yahin"
+    },
+    {
+      "key": "रह",
+      "type": "string",
+      "value": "reh"
+    },
+    {
+      "key": "देख",
+      "type": "string",
+      "value": "dekh"
+    },
+    {
+      "key": "जमकर",
+      "type": "string",
+      "value": "jamkar"
+    },
+    {
+      "key": "वर्जिश",
+      "type": "string",
+      "value": "varjish"
+    },
+    {
+      "key": "करियो",
+      "type": "string",
+      "value": "kariyo"
+    },
+    {
+      "key": "मिल्खा",
+      "type": "string",
+      "value": "milkha"
+    },
+    {
+      "key": "सिंह",
+      "type": "string",
+      "value": "sinh"
+    },
+    {
+      "key": "बन",
+      "type": "string",
+      "value": "ban"
+    },
+    {
+      "key": "आकर",
+      "type": "string",
+      "value": "aakar"
+    },
+    {
+      "key": "दौड़",
+      "type": "string",
+      "value": "daud"
+    },
+    {
+      "key": "लगाऊँगा",
+      "type": "string",
+      "value": "lagaunga"
+    },
+    {
+      "key": "तुझसे",
+      "type": "string",
+      "value": "tujhse"
+    },
+    {
+      "key": "कमली",
+      "type": "string",
+      "value": "kamli"
+    },
+    {
+      "key": "कदमों",
+      "type": "string",
+      "value": "kadmon"
+    },
+    {
+      "key": "चिड़ियों",
+      "type": "string",
+      "value": "chidiyon"
+    },
+    {
+      "key": "चहचहाहट",
+      "type": "string",
+      "value": "chahachhahat"
+    },
+    {
+      "key": "माँ",
+      "type": "string",
+      "value": "maa"
+    },
+    {
+      "key": "ख़्याल",
+      "type": "string",
+      "value": "khyal"
+    },
+    {
+      "key": "रखियो",
+      "type": "string",
+      "value": "rakhiyo"
+    },
+    {
+      "key": "बेटा",
+      "type": "string",
+      "value": "beta"
+    },
+    {
+      "key": "कमला",
+      "type": "string",
+      "value": "kamla"
+    },
+    {
+      "key": "आजा",
+      "type": "string",
+      "value": "aaja"
+    },
+    {
+      "key": "जल्दी",
+      "type": "string",
+      "value": "jaldi"
+    },
+    {
+      "key": "आना",
+      "type": "string",
+      "value": "aana"
+    },
+    {
+      "key": "सुन",
+      "type": "string",
+      "value": "sun"
+    },
+    {
+      "key": "कमाऊ",
+      "type": "string",
+      "value": "kamau"
+    },
+    {
+      "key": "पूत",
+      "type": "string",
+      "value": "put"
+    },
+    {
+      "key": "दिखाई",
+      "type": "string",
+      "value": "dikhayi"
+    },
+    {
+      "key": "दे",
+      "type": "string",
+      "value": "de"
+    },
+    {
+      "key": "रहे",
+      "type": "string",
+      "value": "rahe"
+    },
+    {
+      "key": "कहाँ",
+      "type": "string",
+      "value": "kahan"
+    },
+    {
+      "key": "चले",
+      "type": "string",
+      "value": "chale"
+    },
+    {
+      "key": "गए",
+      "type": "string",
+      "value": "gaye"
+    },
+    {
+      "key": "अजी",
+      "type": "string",
+      "value": "aji"
+    },
+    {
+      "key": "मेले",
+      "type": "string",
+      "value": "mele"
+    },
+    {
+      "key": "परसों",
+      "type": "string",
+      "value": "parson"
+    },
+    {
+      "key": "जाएँगे",
+      "type": "string",
+      "value": "jayenge"
+    },
+    {
+      "key": "लड़ाई",
+      "type": "string",
+      "value": "ladayi"
+    },
+    {
+      "key": "नित",
+      "type": "string",
+      "value": "nit"
+    },
+    {
+      "key": "नई",
+      "type": "string",
+      "value": "nayi"
+    },
+    {
+      "key": "ख़बरें",
+      "type": "string",
+      "value": "khabrein"
+    },
+    {
+      "key": "लेकर",
+      "type": "string",
+      "value": "lekar"
+    },
+    {
+      "key": "आते",
+      "type": "string",
+      "value": "aate"
+    },
+    {
+      "key": "आज",
+      "type": "string",
+      "value": "aaj"
+    },
+    {
+      "key": "बाप",
+      "type": "string",
+      "value": "bap"
+    },
+    {
+      "key": "को",
+      "type": "string",
+      "value": "ko"
+    },
+    {
+      "key": "ज़रूरत",
+      "type": "string",
+      "value": "zarurat"
+    },
+    {
+      "key": "पड़ी",
+      "type": "string",
+      "value": "padi"
+    },
+    {
+      "key": "मेला",
+      "type": "string",
+      "value": "mela"
+    },
+    {
+      "key": "देखने",
+      "type": "string",
+      "value": "dekhne"
+    },
+    {
+      "key": "निकम्मेनिकम्मे",
+      "type": "string",
+      "value": "nikammenikamme"
+    },
+    {
+      "key": "कहते",
+      "type": "string",
+      "value": "kehte"
+    },
+    {
+      "key": "रहते",
+      "type": "string",
+      "value": "rehte"
+    },
+    {
+      "key": "कुछ",
+      "type": "string",
+      "value": "kuchh"
+    },
+    {
+      "key": "करकर",
+      "type": "string",
+      "value": "karkar"
+    },
+    {
+      "key": "आएँगे",
+      "type": "string",
+      "value": "aayenge"
+    },
+    {
+      "key": "केवल",
+      "type": "string",
+      "value": "keval"
+    },
+    {
+      "key": "कमाता",
+      "type": "string",
+      "value": "kamata"
+    },
+    {
+      "key": "उस",
+      "type": "string",
+      "value": "us"
+    },
+    {
+      "key": "खर्च",
+      "type": "string",
+      "value": "kharch"
+    },
+    {
+      "key": "किया",
+      "type": "string",
+      "value": "kiya"
+    },
+    {
+      "key": "था",
+      "type": "string",
+      "value": "tha"
+    },
+    {
+      "key": "हर",
+      "type": "string",
+      "value": "har"
+    },
+    {
+      "key": "समय",
+      "type": "string",
+      "value": "samay"
+    },
+    {
+      "key": "लिए",
+      "type": "string",
+      "value": "liye"
+    },
+    {
+      "key": "बचा",
+      "type": "string",
+      "value": "bacha"
+    },
+    {
+      "key": "सब",
+      "type": "string",
+      "value": "sab"
+    },
+    {
+      "key": "बेच",
+      "type": "string",
+      "value": "bech"
+    },
+    {
+      "key": "खा",
+      "type": "string",
+      "value": "kha"
+    },
+    {
+      "key": "बाकी",
+      "type": "string",
+      "value": "baki"
+    },
+    {
+      "key": "सिर्फ़",
+      "type": "string",
+      "value": "sirf"
+    },
+    {
+      "key": "एकड़",
+      "type": "string",
+      "value": "ekad"
+    },
+    {
+      "key": "फ़िकर",
+      "type": "string",
+      "value": "fikar"
+    },
+    {
+      "key": "पुत्तर",
+      "type": "string",
+      "value": "puttar"
+    },
+    {
+      "key": "पाँच",
+      "type": "string",
+      "value": "panch"
+    },
+    {
+      "key": "ज़मीन",
+      "type": "string",
+      "value": "zamin"
+    },
+    {
+      "key": "वाली",
+      "type": "string",
+      "value": "vali"
+    },
+    {
+      "key": "सात",
+      "type": "string",
+      "value": "sat"
+    },
+    {
+      "key": "बथेरी",
+      "type": "string",
+      "value": "batheri"
+    },
+    {
+      "key": "रहन",
+      "type": "string",
+      "value": "rahan"
+    },
+    {
+      "key": "द्यो",
+      "type": "string",
+      "value": "dyo"
+    },
+    {
+      "key": "कल",
+      "type": "string",
+      "value": "kal"
+    },
+    {
+      "key": "परजाई",
+      "type": "string",
+      "value": "parjayi"
+    },
+    {
+      "key": "पास",
+      "type": "string",
+      "value": "pas"
+    },
+    {
+      "key": "जाना",
+      "type": "string",
+      "value": "jana"
+    },
+    {
+      "key": "थोड़ा",
+      "type": "string",
+      "value": "thoda"
+    },
+    {
+      "key": "धीरेधीरे",
+      "type": "string",
+      "value": "dhiredhire"
+    },
+    {
+      "key": "इन",
+      "type": "string",
+      "value": "in"
+    },
+    {
+      "key": "मुस्टंडों",
+      "type": "string",
+      "value": "mustandon"
+    },
+    {
+      "key": "समझा",
+      "type": "string",
+      "value": "samjha"
+    },
+    {
+      "key": "अपनी",
+      "type": "string",
+      "value": "apni"
+    },
+    {
+      "key": "चौधराहट",
+      "type": "string",
+      "value": "chaudhrahat"
+    },
+    {
+      "key": "दिखाएँ",
+      "type": "string",
+      "value": "dikhayein"
+    },
+    {
+      "key": "वहाँ",
+      "type": "string",
+      "value": "vahan"
+    },
+    {
+      "key": "मक्खियाँ",
+      "type": "string",
+      "value": "makkhiyan"
+    },
+    {
+      "key": "फिल्म",
+      "type": "string",
+      "value": "philm"
+    },
+    {
+      "key": "गईं",
+      "type": "string",
+      "value": "gayin"
+    },
+    {
+      "key": "दिल्ली",
+      "type": "string",
+      "value": "dilli"
+    },
+    {
+      "key": "शहर",
+      "type": "string",
+      "value": "shehar"
+    },
+    {
+      "key": "जब",
+      "type": "string",
+      "value": "jab"
+    },
+    {
+      "key": "रात",
+      "type": "string",
+      "value": "rat"
+    },
+    {
+      "key": "ख़त्म",
+      "type": "string",
+      "value": "khatm"
+    },
+    {
+      "key": "हुई",
+      "type": "string",
+      "value": "hui"
+    },
+    {
+      "key": "मक्खी",
+      "type": "string",
+      "value": "makkhi"
+    },
+    {
+      "key": "बोलती",
+      "type": "string",
+      "value": "bolti"
+    },
+    {
+      "key": "दूसरी",
+      "type": "string",
+      "value": "dusri"
+    },
+    {
+      "key": "हायहाय",
+      "type": "string",
+      "value": "hayhay"
+    },
+    {
+      "key": "बहुत",
+      "type": "string",
+      "value": "bahut"
+    },
+    {
+      "key": "थक",
+      "type": "string",
+      "value": "thak"
+    },
+    {
+      "key": "गई",
+      "type": "string",
+      "value": "gayi"
+    },
+    {
+      "key": "मुझसे",
+      "type": "string",
+      "value": "mujhse"
+    },
+    {
+      "key": "चला",
+      "type": "string",
+      "value": "chala"
+    },
+    {
+      "key": "कोई",
+      "type": "string",
+      "value": "koi"
+    },
+    {
+      "key": "कुत्ता",
+      "type": "string",
+      "value": "kutta"
+    },
+    {
+      "key": "लेते",
+      "type": "string",
+      "value": "lete"
+    },
+    {
+      "key": "संशयभरी",
+      "type": "string",
+      "value": "sanshyabhri"
+    },
+    {
+      "key": "धुन",
+      "type": "string",
+      "value": "dhun"
+    },
+    {
+      "key": "कौन",
+      "type": "string",
+      "value": "kaun"
+    },
+    {
+      "key": "ओहो",
+      "type": "string",
+      "value": "oho"
+    },
+    {
+      "key": "सरदार",
+      "type": "string",
+      "value": "sardar"
+    },
+    {
+      "key": "शराफ़त",
+      "type": "string",
+      "value": "sharafat"
+    },
+    {
+      "key": "डेरा",
+      "type": "string",
+      "value": "dera"
+    },
+    {
+      "key": "डालने",
+      "type": "string",
+      "value": "dalne"
+    },
+    {
+      "key": "रब",
+      "type": "string",
+      "value": "rab"
+    },
+    {
+      "key": "ख़ैर",
+      "type": "string",
+      "value": "khair"
+    },
+    {
+      "key": "करे",
+      "type": "string",
+      "value": "kare"
+    },
+    {
+      "key": "लगता",
+      "type": "string",
+      "value": "lagta"
+    },
+    {
+      "key": "गाँव",
+      "type": "string",
+      "value": "gaon"
+    },
+    {
+      "key": "आफ़त",
+      "type": "string",
+      "value": "aafat"
+    },
+    {
+      "key": "आने",
+      "type": "string",
+      "value": "aane"
+    },
+    {
+      "key": "जाकर",
+      "type": "string",
+      "value": "jakar"
+    },
+    {
+      "key": "ज़रा",
+      "type": "string",
+      "value": "zara"
+    },
+    {
+      "key": "अच्छी",
+      "type": "string",
+      "value": "acchi"
+    },
+    {
+      "key": "तरह",
+      "type": "string",
+      "value": "tareh"
+    },
+    {
+      "key": "शरीफ़ों",
+      "type": "string",
+      "value": "sharifon"
+    },
+    {
+      "key": "जैसा",
+      "type": "string",
+      "value": "jaisa"
+    },
+    {
+      "key": "बर्ताव",
+      "type": "string",
+      "value": "bartav"
+    },
+    {
+      "key": "समझ",
+      "type": "string",
+      "value": "samajh"
+    },
+    {
+      "key": "तुम्हें",
+      "type": "string",
+      "value": "tumhein"
+    },
+    {
+      "key": "हाँहाँ",
+      "type": "string",
+      "value": "haanhaan"
+    },
+    {
+      "key": "लिया",
+      "type": "string",
+      "value": "liya"
+    },
+    {
+      "key": "गीत",
+      "type": "string",
+      "value": "git"
+    },
+    {
+      "key": "गुनगुनाने",
+      "type": "string",
+      "value": "gungunane"
+    },
+    {
+      "key": "बच्चों",
+      "type": "string",
+      "value": "bacchon"
+    },
+    {
+      "key": "बोलने",
+      "type": "string",
+      "value": "bolne"
+    },
+    {
+      "key": "गाय",
+      "type": "string",
+      "value": "gay"
+    },
+    {
+      "key": "रंभाने",
+      "type": "string",
+      "value": "rambhane"
+    },
+    {
+      "key": "भूख",
+      "type": "string",
+      "value": "bhukh"
+    },
+    {
+      "key": "लगी",
+      "type": "string",
+      "value": "lagi"
+    },
+    {
+      "key": "तुझे",
+      "type": "string",
+      "value": "tujhe"
+    },
+    {
+      "key": "देती",
+      "type": "string",
+      "value": "deti"
+    },
+    {
+      "key": "दरवाज़ा",
+      "type": "string",
+      "value": "darvaza"
+    },
+    {
+      "key": "बजाने",
+      "type": "string",
+      "value": "bajane"
+    },
+    {
+      "key": "आए",
+      "type": "string",
+      "value": "aaye"
+    },
+    {
+      "key": "जीती",
+      "type": "string",
+      "value": "jiti"
+    },
+    {
+      "key": "नमस्ते",
+      "type": "string",
+      "value": "namaste"
+    },
+    {
+      "key": "जींदी",
+      "type": "string",
+      "value": "jindi"
+    },
+    {
+      "key": "खुश",
+      "type": "string",
+      "value": "khush"
+    },
+    {
+      "key": "भाभी",
+      "type": "string",
+      "value": "bhabhi"
+    },
+    {
+      "key": "किधर",
+      "type": "string",
+      "value": "kidhar"
+    },
+    {
+      "key": "अंदर",
+      "type": "string",
+      "value": "andar"
+    },
+    {
+      "key": "पैरी",
+      "type": "string",
+      "value": "pairi"
+    },
+    {
+      "key": "पौना",
+      "type": "string",
+      "value": "pauna"
+    },
+    {
+      "key": "कैसी",
+      "type": "string",
+      "value": "kaisi"
+    },
+    {
+      "key": "दुर्गा",
+      "type": "string",
+      "value": "durga"
+    },
+    {
+      "key": "आप",
+      "type": "string",
+      "value": "aap"
+    },
+    {
+      "key": "कैसे",
+      "type": "string",
+      "value": "kaise"
+    },
+    {
+      "key": "ओए",
+      "type": "string",
+      "value": "oye"
+    },
+    {
+      "key": "बहन",
+      "type": "string",
+      "value": "bahan"
+    },
+    {
+      "key": "मदद",
+      "type": "string",
+      "value": "madad"
+    },
+    {
+      "key": "इधर",
+      "type": "string",
+      "value": "idhar"
+    },
+    {
+      "key": "करो",
+      "type": "string",
+      "value": "karo"
+    },
+    {
+      "key": "ताई",
+      "type": "string",
+      "value": "tayi"
+    },
+    {
+      "key": "हट",
+      "type": "string",
+      "value": "hat"
+    },
+    {
+      "key": "कितने",
+      "type": "string",
+      "value": "kitne"
+    },
+    {
+      "key": "बड़े",
+      "type": "string",
+      "value": "bade"
+    },
+    {
+      "key": "आराम",
+      "type": "string",
+      "value": "aaram"
+    },
+    {
+      "key": "नाल",
+      "type": "string",
+      "value": "nal"
+    },
+    {
+      "key": "आओ",
+      "type": "string",
+      "value": "aao"
+    },
+    {
+      "key": "बैठो",
+      "type": "string",
+      "value": "baitho"
+    },
+    {
+      "key": "छड्ड",
+      "type": "string",
+      "value": "chhadd"
+    },
+    {
+      "key": "दिनों",
+      "type": "string",
+      "value": "dinon"
+    },
+    {
+      "key": "याद",
+      "type": "string",
+      "value": "yad"
+    },
+    {
+      "key": "आई",
+      "type": "string",
+      "value": "aayi"
+    },
+    {
+      "key": "हमारी",
+      "type": "string",
+      "value": "hamari"
+    },
+    {
+      "key": "पकड़ियो",
+      "type": "string",
+      "value": "pakdiyo"
+    },
+    {
+      "key": "आपने",
+      "type": "string",
+      "value": "aapne"
+    },
+    {
+      "key": "कभी",
+      "type": "string",
+      "value": "kabhi"
+    },
+    {
+      "key": "हम",
+      "type": "string",
+      "value": "hum"
+    },
+    {
+      "key": "आपसे",
+      "type": "string",
+      "value": "aapse"
+    },
+    {
+      "key": "खड़ी",
+      "type": "string",
+      "value": "khadi"
+    },
+    {
+      "key": "चाची",
+      "type": "string",
+      "value": "chachi"
+    },
+    {
+      "key": "कोल",
+      "type": "string",
+      "value": "kol"
+    },
+    {
+      "key": "माथा",
+      "type": "string",
+      "value": "matha"
+    },
+    {
+      "key": "चूमने",
+      "type": "string",
+      "value": "chumne"
+    },
+    {
+      "key": "अरे",
+      "type": "string",
+      "value": "are"
+    },
+    {
+      "key": "कमलिए",
+      "type": "string",
+      "value": "kamliye"
+    },
+    {
+      "key": "चाचाचाची",
+      "type": "string",
+      "value": "chachachachi"
+    },
+    {
+      "key": "प्रावा",
+      "type": "string",
+      "value": "prava"
+    },
+    {
+      "key": "चाय",
+      "type": "string",
+      "value": "chay"
+    },
+    {
+      "key": "बना",
+      "type": "string",
+      "value": "bana"
+    },
+    {
+      "key": "ला",
+      "type": "string",
+      "value": "la"
+    },
+    {
+      "key": "अब",
+      "type": "string",
+      "value": "ab"
+    },
+    {
+      "key": "काफ़ी",
+      "type": "string",
+      "value": "kafi"
+    },
+    {
+      "key": "बड़ी",
+      "type": "string",
+      "value": "badi"
+    },
+    {
+      "key": "होर",
+      "type": "string",
+      "value": "hor"
+    },
+    {
+      "key": "चिट्ठी",
+      "type": "string",
+      "value": "chitthi"
+    },
+    {
+      "key": "पत्र",
+      "type": "string",
+      "value": "patra"
+    },
+    {
+      "key": "इस",
+      "type": "string",
+      "value": "is"
+    },
+    {
+      "key": "दरानी",
+      "type": "string",
+      "value": "darani"
+    },
+    {
+      "key": "करा",
+      "type": "string",
+      "value": "kara"
+    },
+    {
+      "key": "बताओ",
+      "type": "string",
+      "value": "batao"
+    },
+    {
+      "key": "कब",
+      "type": "string",
+      "value": "kab"
+    },
+    {
+      "key": "रखे",
+      "type": "string",
+      "value": "rakhe"
+    },
+    {
+      "key": "सुना",
+      "type": "string",
+      "value": "suna"
+    },
+    {
+      "key": "उसका",
+      "type": "string",
+      "value": "uska"
+    },
+    {
+      "key": "कृपा",
+      "type": "string",
+      "value": "kripa"
+    },
+    {
+      "key": "ईश्वर",
+      "type": "string",
+      "value": "eeshvar"
+    },
+    {
+      "key": "जाए",
+      "type": "string",
+      "value": "jaye"
+    },
+    {
+      "key": "मुझे",
+      "type": "string",
+      "value": "mujhe"
+    },
+    {
+      "key": "बातें",
+      "type": "string",
+      "value": "batein"
+    },
+    {
+      "key": "आपकी",
+      "type": "string",
+      "value": "aapki"
+    },
+    {
+      "key": "यानी",
+      "type": "string",
+      "value": "yani"
+    },
+    {
+      "key": "साहब",
+      "type": "string",
+      "value": "sahab"
+    },
+    {
+      "key": "वाही",
+      "type": "string",
+      "value": "vahi"
+    },
+    {
+      "key": "अ",
+      "type": "string",
+      "value": "a"
+    },
+    {
+      "key": "छोड़ो",
+      "type": "string",
+      "value": "chhodo"
+    },
+    {
+      "key": "सोचा",
+      "type": "string",
+      "value": "socha"
+    },
+    {
+      "key": "तुम",
+      "type": "string",
+      "value": "tum"
+    },
+    {
+      "key": "बैठे",
+      "type": "string",
+      "value": "baithe"
+    },
+    {
+      "key": "मैंने",
+      "type": "string",
+      "value": "mainne"
+    },
+    {
+      "key": "सोचना",
+      "type": "string",
+      "value": "sochna"
+    },
+    {
+      "key": "अगर",
+      "type": "string",
+      "value": "agar"
+    },
+    {
+      "key": "हमारे",
+      "type": "string",
+      "value": "hamare"
+    },
+    {
+      "key": "हाथ",
+      "type": "string",
+      "value": "hath"
+    },
+    {
+      "key": "दस",
+      "type": "string",
+      "value": "das"
+    },
+    {
+      "key": "दिन",
+      "type": "string",
+      "value": "din"
+    },
+    {
+      "key": "दफ़ा",
+      "type": "string",
+      "value": "dafa"
+    },
+    {
+      "key": "दें",
+      "type": "string",
+      "value": "dein"
+    },
+    {
+      "key": "मुस्कुराते",
+      "type": "string",
+      "value": "muskurate"
+    },
+    {
+      "key": "कहना",
+      "type": "string",
+      "value": "kehna"
+    },
+    {
+      "key": "जितना",
+      "type": "string",
+      "value": "jitna"
+    },
+    {
+      "key": "ख़ुद",
+      "type": "string",
+      "value": "khud"
+    },
+    {
+      "key": "पढ़ा",
+      "type": "string",
+      "value": "padha"
+    },
+    {
+      "key": "उतना",
+      "type": "string",
+      "value": "utna"
+    },
+    {
+      "key": "पढ़ाएगा",
+      "type": "string",
+      "value": "padhayega"
+    },
+    {
+      "key": "रहकर",
+      "type": "string",
+      "value": "rehkar"
+    },
+    {
+      "key": "दिमाग़",
+      "type": "string",
+      "value": "dimag"
+    },
+    {
+      "key": "ख़राब",
+      "type": "string",
+      "value": "kharab"
+    },
+    {
+      "key": "कहीं",
+      "type": "string",
+      "value": "kahin"
+    },
+    {
+      "key": "लड़कियाँ",
+      "type": "string",
+      "value": "ladkiyan"
+    },
+    {
+      "key": "ज़्यादा",
+      "type": "string",
+      "value": "zyada"
+    },
+    {
+      "key": "पढ़लिख",
+      "type": "string",
+      "value": "padhlikh"
+    },
+    {
+      "key": "लड़का",
+      "type": "string",
+      "value": "ladka"
+    },
+    {
+      "key": "ढूँढ",
+      "type": "string",
+      "value": "dhundh"
+    },
+    {
+      "key": "लेगा",
+      "type": "string",
+      "value": "lega"
+    },
+    {
+      "key": "माँबाप",
+      "type": "string",
+      "value": "maabap"
+    },
+    {
+      "key": "ऊपर",
+      "type": "string",
+      "value": "oopar"
+    },
+    {
+      "key": "कर्ज़",
+      "type": "string",
+      "value": "karz"
+    },
+    {
+      "key": "होती",
+      "type": "string",
+      "value": "hoti"
+    },
+    {
+      "key": "जितनी",
+      "type": "string",
+      "value": "jitni"
+    },
+    {
+      "key": "उतर",
+      "type": "string",
+      "value": "utar"
+    },
+    {
+      "key": "उन्ना",
+      "type": "string",
+      "value": "unna"
+    },
+    {
+      "key": "चंगा",
+      "type": "string",
+      "value": "changa"
+    },
+    {
+      "key": "कर्ज़वर्ज़",
+      "type": "string",
+      "value": "karzvarz"
+    },
+    {
+      "key": "सूद",
+      "type": "string",
+      "value": "sud"
+    },
+    {
+      "key": "बढ़ूँगी",
+      "type": "string",
+      "value": "badhungi"
+    },
+    {
+      "key": "लगूँगी",
+      "type": "string",
+      "value": "lagungi"
+    },
+    {
+      "key": "नी",
+      "type": "string",
+      "value": "ni"
+    },
+    {
+      "key": "मोईए",
+      "type": "string",
+      "value": "moiye"
+    },
+    {
+      "key": "व्याह",
+      "type": "string",
+      "value": "vyah"
+    },
+    {
+      "key": "दी",
+      "type": "string",
+      "value": "di"
+    },
+    {
+      "key": "गल्लां",
+      "type": "string",
+      "value": "gallan"
+    },
+    {
+      "key": "करदी",
+      "type": "string",
+      "value": "kardi"
+    },
+    {
+      "key": "ब्याह",
+      "type": "string",
+      "value": "byah"
+    },
+    {
+      "key": "सारे",
+      "type": "string",
+      "value": "sare"
+    },
+    {
+      "key": "परिवार",
+      "type": "string",
+      "value": "parivar"
+    },
+    {
+      "key": "ज़िम्मेदारी",
+      "type": "string",
+      "value": "zimmedari"
+    },
+    {
+      "key": "उठा",
+      "type": "string",
+      "value": "utha"
+    },
+    {
+      "key": "लूँ",
+      "type": "string",
+      "value": "lun"
+    },
+    {
+      "key": "खाने",
+      "type": "string",
+      "value": "khane"
+    },
+    {
+      "key": "वाले",
+      "type": "string",
+      "value": "vale"
+    },
+    {
+      "key": "सारी",
+      "type": "string",
+      "value": "sari"
+    },
+    {
+      "key": "इकट्ठी",
+      "type": "string",
+      "value": "ikatthi"
+    },
+    {
+      "key": "मतलब",
+      "type": "string",
+      "value": "matlab"
+    },
+    {
+      "key": "मतलबवतलब",
+      "type": "string",
+      "value": "matlabvatlab"
+    },
+    {
+      "key": "मालूम",
+      "type": "string",
+      "value": "malum"
+    },
+    {
+      "key": "सारा",
+      "type": "string",
+      "value": "sara"
+    },
+    {
+      "key": "हमारा",
+      "type": "string",
+      "value": "hamara"
+    },
+    {
+      "key": "करता",
+      "type": "string",
+      "value": "karta"
+    },
+    {
+      "key": "लेकिन",
+      "type": "string",
+      "value": "lekin"
+    },
+    {
+      "key": "बँटतेबँटते",
+      "type": "string",
+      "value": "banttebantte"
+    },
+    {
+      "key": "हालत",
+      "type": "string",
+      "value": "halat"
+    },
+    {
+      "key": "रोटियों",
+      "type": "string",
+      "value": "rotiyon"
+    },
+    {
+      "key": "लाले",
+      "type": "string",
+      "value": "lale"
+    },
+    {
+      "key": "पड़",
+      "type": "string",
+      "value": "pad"
+    },
+    {
+      "key": "दूसरा",
+      "type": "string",
+      "value": "dusra"
+    },
+    {
+      "key": "मेहनत",
+      "type": "string",
+      "value": "mehnat"
+    },
+    {
+      "key": "चाहती",
+      "type": "string",
+      "value": "chahti"
+    },
+    {
+      "key": "मगर",
+      "type": "string",
+      "value": "magar"
+    },
+    {
+      "key": "अड़",
+      "type": "string",
+      "value": "ad"
+    },
+    {
+      "key": "हिस्से",
+      "type": "string",
+      "value": "hisse"
+    },
+    {
+      "key": "मर",
+      "type": "string",
+      "value": "mar"
+    },
+    {
+      "key": "होते",
+      "type": "string",
+      "value": "hote"
+    },
+    {
+      "key": "लगोगी",
+      "type": "string",
+      "value": "lagogi"
+    },
+    {
+      "key": "लगा",
+      "type": "string",
+      "value": "laga"
+    },
+    {
+      "key": "बच्चा",
+      "type": "string",
+      "value": "baccha"
+    },
+    {
+      "key": "दुनियादारी",
+      "type": "string",
+      "value": "duniyadari"
+    },
+    {
+      "key": "ज़मीनजायदाद",
+      "type": "string",
+      "value": "zaminjaydad"
+    },
+    {
+      "key": "आएँगी",
+      "type": "string",
+      "value": "aayengi"
+    },
+    {
+      "key": "साँझी",
+      "type": "string",
+      "value": "sanjhi"
+    },
+    {
+      "key": "जाएगी",
+      "type": "string",
+      "value": "jayegi"
+    },
+    {
+      "key": "ते",
+      "type": "string",
+      "value": "te"
+    },
+    {
+      "key": "फ़िक्र",
+      "type": "string",
+      "value": "fikra"
+    },
+    {
+      "key": "फांका",
+      "type": "string",
+      "value": "phanka"
+    },
+    {
+      "key": "रहेगा",
+      "type": "string",
+      "value": "rahega"
+    },
+    {
+      "key": "फ़सल",
+      "type": "string",
+      "value": "fasal"
+    },
+    {
+      "key": "उगाकर",
+      "type": "string",
+      "value": "ugakar"
+    },
+    {
+      "key": "तुम्हारे",
+      "type": "string",
+      "value": "tumhare"
+    },
+    {
+      "key": "भेज",
+      "type": "string",
+      "value": "bhej"
+    },
+    {
+      "key": "करेंगे",
+      "type": "string",
+      "value": "karenge"
+    },
+    {
+      "key": "चक्कर",
+      "type": "string",
+      "value": "chakkar"
+    },
+    {
+      "key": "पड़ते",
+      "type": "string",
+      "value": "padte"
+    },
+    {
+      "key": "पहले",
+      "type": "string",
+      "value": "pehle"
+    },
+    {
+      "key": "कृपाल",
+      "type": "string",
+      "value": "kripal"
+    },
+    {
+      "key": "रखी",
+      "type": "string",
+      "value": "rakhi"
+    },
+    {
+      "key": "पराया",
+      "type": "string",
+      "value": "paraya"
+    },
+    {
+      "key": "संभालेगा",
+      "type": "string",
+      "value": "sambhalega"
+    },
+    {
+      "key": "बच्चे",
+      "type": "string",
+      "value": "bacche"
+    },
+    {
+      "key": "करते",
+      "type": "string",
+      "value": "karte"
+    },
+    {
+      "key": "करें",
+      "type": "string",
+      "value": "karein"
+    },
+    {
+      "key": "बीच",
+      "type": "string",
+      "value": "bich"
+    },
+    {
+      "key": "बोला",
+      "type": "string",
+      "value": "bola"
+    },
+    {
+      "key": "मेरा",
+      "type": "string",
+      "value": "mera"
+    },
+    {
+      "key": "मशवरा",
+      "type": "string",
+      "value": "mashavra"
+    },
+    {
+      "key": "इनके",
+      "type": "string",
+      "value": "inke"
+    },
+    {
+      "key": "नाम",
+      "type": "string",
+      "value": "nam"
+    },
+    {
+      "key": "होगी",
+      "type": "string",
+      "value": "hogi"
+    },
+    {
+      "key": "कितना",
+      "type": "string",
+      "value": "kitna"
+    },
+    {
+      "key": "रुतबा",
+      "type": "string",
+      "value": "rutba"
+    },
+    {
+      "key": "होगा",
+      "type": "string",
+      "value": "hoga"
+    },
+    {
+      "key": "कितनी",
+      "type": "string",
+      "value": "kitni"
+    },
+    {
+      "key": "शान",
+      "type": "string",
+      "value": "shan"
+    },
+    {
+      "key": "आमदनी",
+      "type": "string",
+      "value": "aamadni"
+    },
+    {
+      "key": "तुम्हारी",
+      "type": "string",
+      "value": "tumhari"
+    },
+    {
+      "key": "प्राजी",
+      "type": "string",
+      "value": "praji"
+    },
+    {
+      "key": "पालूँगा",
+      "type": "string",
+      "value": "palunga"
+    },
+    {
+      "key": "मेरी",
+      "type": "string",
+      "value": "meri"
+    },
+    {
+      "key": "क्योंकि",
+      "type": "string",
+      "value": "kyonki"
+    },
+    {
+      "key": "बड़ा",
+      "type": "string",
+      "value": "bada"
+    },
+    {
+      "key": "पालेंगे",
+      "type": "string",
+      "value": "palenge"
+    },
+    {
+      "key": "धूमधाम",
+      "type": "string",
+      "value": "dhumdham"
+    },
+    {
+      "key": "शादी",
+      "type": "string",
+      "value": "shadi"
+    },
+    {
+      "key": "जगह",
+      "type": "string",
+      "value": "jageh"
+    },
+    {
+      "key": "ऐसे",
+      "type": "string",
+      "value": "aise"
+    },
+    {
+      "key": "दूँ",
+      "type": "string",
+      "value": "dun"
+    },
+    {
+      "key": "तुमने",
+      "type": "string",
+      "value": "tumne"
+    },
+    {
+      "key": "कचहरियों",
+      "type": "string",
+      "value": "kachehriyon"
+    },
+    {
+      "key": "थोड़ी",
+      "type": "string",
+      "value": "thodi"
+    },
+    {
+      "key": "लगाने",
+      "type": "string",
+      "value": "lagane"
+    },
+    {
+      "key": "कचहरी",
+      "type": "string",
+      "value": "kachehri"
+    },
+    {
+      "key": "कागज़",
+      "type": "string",
+      "value": "kagaz"
+    },
+    {
+      "key": "तैयार",
+      "type": "string",
+      "value": "taiyar"
+    },
+    {
+      "key": "कराकर",
+      "type": "string",
+      "value": "karakar"
+    },
+    {
+      "key": "आया",
+      "type": "string",
+      "value": "aaya"
+    },
+    {
+      "key": "दस्तख़त",
+      "type": "string",
+      "value": "dastakhat"
+    },
+    {
+      "key": "नौकरी",
+      "type": "string",
+      "value": "naukri"
+    },
+    {
+      "key": "ख़ानदान",
+      "type": "string",
+      "value": "khandan"
+    },
+    {
+      "key": "जायदाद",
+      "type": "string",
+      "value": "jaydad"
+    },
+    {
+      "key": "सुख",
+      "type": "string",
+      "value": "sukh"
+    },
+    {
+      "key": "भोगेगा",
+      "type": "string",
+      "value": "bhogega"
+    },
+    {
+      "key": "यहाँ",
+      "type": "string",
+      "value": "yahan"
+    },
+    {
+      "key": "रहेगी",
+      "type": "string",
+      "value": "rahegi"
+    },
+    {
+      "key": "हमसे",
+      "type": "string",
+      "value": "hamse"
+    },
+    {
+      "key": "अपना",
+      "type": "string",
+      "value": "apna"
+    },
+    {
+      "key": "सकता",
+      "type": "string",
+      "value": "sakta"
+    },
+    {
+      "key": "लो",
+      "type": "string",
+      "value": "lo"
+    },
+    {
+      "key": "उसकी",
+      "type": "string",
+      "value": "uski"
+    },
+    {
+      "key": "होंगे",
+      "type": "string",
+      "value": "honge"
+    },
+    {
+      "key": "उनका",
+      "type": "string",
+      "value": "unka"
+    },
+    {
+      "key": "हक़",
+      "type": "string",
+      "value": "hak"
+    },
+    {
+      "key": "छीन",
+      "type": "string",
+      "value": "chhin"
+    },
+    {
+      "key": "सकती",
+      "type": "string",
+      "value": "sakti"
+    },
+    {
+      "key": "मंगत",
+      "type": "string",
+      "value": "mangat"
+    },
+    {
+      "key": "ऐसा",
+      "type": "string",
+      "value": "aisa"
+    },
+    {
+      "key": "जिससे",
+      "type": "string",
+      "value": "jisse"
+    },
+    {
+      "key": "सामने",
+      "type": "string",
+      "value": "samne"
+    },
+    {
+      "key": "शर्मिंदा",
+      "type": "string",
+      "value": "sharminda"
+    },
+    {
+      "key": "होना",
+      "type": "string",
+      "value": "hona"
+    },
+    {
+      "key": "इसमें",
+      "type": "string",
+      "value": "ismein"
+    },
+    {
+      "key": "होने",
+      "type": "string",
+      "value": "hone"
+    },
+    {
+      "key": "ज़िम्मेदारियाँ",
+      "type": "string",
+      "value": "zimmedariyan"
+    },
+    {
+      "key": "हमने",
+      "type": "string",
+      "value": "hamne"
+    },
+    {
+      "key": "हथिया",
+      "type": "string",
+      "value": "hathiya"
+    },
+    {
+      "key": "लूँगा",
+      "type": "string",
+      "value": "lunga"
+    },
+    {
+      "key": "चादर",
+      "type": "string",
+      "value": "chadar"
+    },
+    {
+      "key": "तनावपूर्ण",
+      "type": "string",
+      "value": "tanavpurn"
+    },
+    {
+      "key": "तेरी",
+      "type": "string",
+      "value": "teri"
+    },
+    {
+      "key": "जुर्रत",
+      "type": "string",
+      "value": "jurrat"
+    },
+    {
+      "key": "कहने",
+      "type": "string",
+      "value": "kehne"
+    },
+    {
+      "key": "वैसे",
+      "type": "string",
+      "value": "vaise"
+    },
+    {
+      "key": "सौत",
+      "type": "string",
+      "value": "saut"
+    },
+    {
+      "key": "जाओगी",
+      "type": "string",
+      "value": "jaogi"
+    },
+    {
+      "key": "मिट्टी",
+      "type": "string",
+      "value": "mitti"
+    },
+    {
+      "key": "लगती",
+      "type": "string",
+      "value": "lagti"
+    },
+    {
+      "key": "इज़्ज़त",
+      "type": "string",
+      "value": "izzat"
+    },
+    {
+      "key": "बाँट",
+      "type": "string",
+      "value": "bant"
+    },
+    {
+      "key": "लूँगी",
+      "type": "string",
+      "value": "lungi"
+    },
+    {
+      "key": "ख़बरदार",
+      "type": "string",
+      "value": "khabardar"
+    },
+    {
+      "key": "मुँह",
+      "type": "string",
+      "value": "munh"
+    },
+    {
+      "key": "लफ़्ज़",
+      "type": "string",
+      "value": "lafz"
+    },
+    {
+      "key": "निकाला",
+      "type": "string",
+      "value": "nikala"
+    },
+    {
+      "key": "चुप",
+      "type": "string",
+      "value": "chup"
+    },
+    {
+      "key": "धक्के",
+      "type": "string",
+      "value": "dhakke"
+    },
+    {
+      "key": "निकाल",
+      "type": "string",
+      "value": "nikal"
+    },
+    {
+      "key": "जाओ",
+      "type": "string",
+      "value": "jao"
+    },
+    {
+      "key": "लोगों",
+      "type": "string",
+      "value": "logon"
+    },
+    {
+      "key": "सिर",
+      "type": "string",
+      "value": "sir"
+    },
+    {
+      "key": "ख़ाक",
+      "type": "string",
+      "value": "khak"
+    },
+    {
+      "key": "डालनी",
+      "type": "string",
+      "value": "dalni"
+    },
+    {
+      "key": "डल",
+      "type": "string",
+      "value": "dal"
+    },
+    {
+      "key": "चाहे",
+      "type": "string",
+      "value": "chahe"
+    },
+    {
+      "key": "शब्द",
+      "type": "string",
+      "value": "shabd"
+    },
+    {
+      "key": "आगे",
+      "type": "string",
+      "value": "aage"
+    },
+    {
+      "key": "लियो",
+      "type": "string",
+      "value": "liyo"
+    },
+    {
+      "key": "इतनी",
+      "type": "string",
+      "value": "itni"
+    },
+    {
+      "key": "कमीनी",
+      "type": "string",
+      "value": "kamini"
+    },
+    {
+      "key": "हरकत",
+      "type": "string",
+      "value": "harkat"
+    },
+    {
+      "key": "करोगे",
+      "type": "string",
+      "value": "karoge"
+    },
+    {
+      "key": "नीचपन",
+      "type": "string",
+      "value": "nichpan"
+    },
+    {
+      "key": "आदमी",
+      "type": "string",
+      "value": "aadmi"
+    },
+    {
+      "key": "जिस",
+      "type": "string",
+      "value": "jis"
+    },
+    {
+      "key": "औरत",
+      "type": "string",
+      "value": "aurat"
+    },
+    {
+      "key": "बराबर",
+      "type": "string",
+      "value": "barabar"
+    },
+    {
+      "key": "हों",
+      "type": "string",
+      "value": "hon"
+    },
+    {
+      "key": "समान",
+      "type": "string",
+      "value": "saman"
+    },
+    {
+      "key": "उनसे",
+      "type": "string",
+      "value": "unse"
+    },
+    {
+      "key": "नीच",
+      "type": "string",
+      "value": "nich"
+    },
+    {
+      "key": "रहूँगी",
+      "type": "string",
+      "value": "rahungi"
+    },
+    {
+      "key": "बारे",
+      "type": "string",
+      "value": "bare"
+    },
+    {
+      "key": "इसे",
+      "type": "string",
+      "value": "ise"
+    },
+    {
+      "key": "बड़ों",
+      "type": "string",
+      "value": "badon"
+    },
+    {
+      "key": "तमीज़",
+      "type": "string",
+      "value": "tamiz"
+    },
+    {
+      "key": "सिखाई",
+      "type": "string",
+      "value": "sikhayi"
+    },
+    {
+      "key": "सिखाओगे",
+      "type": "string",
+      "value": "sikhaoge"
+    },
+    {
+      "key": "सौदे",
+      "type": "string",
+      "value": "saude"
+    },
+    {
+      "key": "खसम",
+      "type": "string",
+      "value": "khasam"
+    },
+    {
+      "key": "शर्म",
+      "type": "string",
+      "value": "sharm"
+    },
+    {
+      "key": "बदतमीज़",
+      "type": "string",
+      "value": "badatmiz"
+    },
+    {
+      "key": "लड़की",
+      "type": "string",
+      "value": "ladki"
+    },
+    {
+      "key": "चकरचकर",
+      "type": "string",
+      "value": "chakarchakar"
+    },
+    {
+      "key": "बोल",
+      "type": "string",
+      "value": "bol"
+    },
+    {
+      "key": "धर",
+      "type": "string",
+      "value": "dhar"
+    },
+    {
+      "key": "भले",
+      "type": "string",
+      "value": "bhale"
+    },
+    {
+      "key": "थे",
+      "type": "string",
+      "value": "the"
+    },
+    {
+      "key": "भरोसा",
+      "type": "string",
+      "value": "bharosa"
+    },
+    {
+      "key": "इससे",
+      "type": "string",
+      "value": "isse"
+    },
+    {
+      "key": "पता",
+      "type": "string",
+      "value": "pata"
+    },
+    {
+      "key": "ज़िंदा",
+      "type": "string",
+      "value": "zinda"
+    },
+    {
+      "key": "या",
+      "type": "string",
+      "value": "ya"
+    },
+    {
+      "key": "होश",
+      "type": "string",
+      "value": "hosh"
+    },
+    {
+      "key": "ज़ुबान",
+      "type": "string",
+      "value": "zuban"
+    },
+    {
+      "key": "संभालकर",
+      "type": "string",
+      "value": "sambhalkar"
+    },
+    {
+      "key": "उल्टा",
+      "type": "string",
+      "value": "ulta"
+    },
+    {
+      "key": "सड़े",
+      "type": "string",
+      "value": "sade"
+    },
+    {
+      "key": "कीड़े",
+      "type": "string",
+      "value": "kide"
+    },
+    {
+      "key": "निकलो",
+      "type": "string",
+      "value": "niklo"
+    },
+    {
+      "key": "जाते",
+      "type": "string",
+      "value": "jate"
+    },
+    {
+      "key": "माँबेटी",
+      "type": "string",
+      "value": "maabeti"
+    },
+    {
+      "key": "नाज़",
+      "type": "string",
+      "value": "naz"
+    },
+    {
+      "key": "लेंगे",
+      "type": "string",
+      "value": "lenge"
+    },
+    {
+      "key": "होता",
+      "type": "string",
+      "value": "hota"
+    },
+    {
+      "key": "चलो",
+      "type": "string",
+      "value": "chalo"
+    },
+    {
+      "key": "चलें",
+      "type": "string",
+      "value": "chalein"
+    },
+    {
+      "key": "पुत्तरों",
+      "type": "string",
+      "value": "puttaron"
+    },
+    {
+      "key": "रखा",
+      "type": "string",
+      "value": "rakha"
+    },
+    {
+      "key": "वड्डी",
+      "type": "string",
+      "value": "vaddi"
+    },
+    {
+      "key": "सेठानी",
+      "type": "string",
+      "value": "sethani"
+    },
+    {
+      "key": "लाठी",
+      "type": "string",
+      "value": "lathi"
+    },
+    {
+      "key": "संशय",
+      "type": "string",
+      "value": "sanshay"
+    },
+    {
+      "key": "भरी",
+      "type": "string",
+      "value": "bhari"
+    },
+    {
+      "key": "भावनात्मक",
+      "type": "string",
+      "value": "bhavnatmak"
+    },
+    {
+      "key": "ज़ोरज़ोर",
+      "type": "string",
+      "value": "zorzor"
+    },
+    {
+      "key": "रोते",
+      "type": "string",
+      "value": "rote"
+    },
+    {
+      "key": "हरि",
+      "type": "string",
+      "value": "hari"
+    },
+    {
+      "key": "ओम",
+      "type": "string",
+      "value": "om"
+    },
+    {
+      "key": "टब्बर",
+      "type": "string",
+      "value": "tabbar"
+    },
+    {
+      "key": "डंगर",
+      "type": "string",
+      "value": "dangar"
+    },
+    {
+      "key": "रंभाना",
+      "type": "string",
+      "value": "rambhana"
+    },
+    {
+      "key": "बंद",
+      "type": "string",
+      "value": "band"
+    },
+    {
+      "key": "हरकतें",
+      "type": "string",
+      "value": "haraktein"
+    },
+    {
+      "key": "आता",
+      "type": "string",
+      "value": "aata"
+    },
+    {
+      "key": "होशियारी",
+      "type": "string",
+      "value": "hoshiyari"
+    },
+    {
+      "key": "पुतर",
+      "type": "string",
+      "value": "putar"
+    },
+    {
+      "key": "मंगतराम",
+      "type": "string",
+      "value": "mangatram"
+    },
+    {
+      "key": "आइए",
+      "type": "string",
+      "value": "aaiye"
+    },
+    {
+      "key": "बिराजिए",
+      "type": "string",
+      "value": "birajiye"
+    },
+    {
+      "key": "बिराजने",
+      "type": "string",
+      "value": "birajne"
+    },
+    {
+      "key": "खड़े",
+      "type": "string",
+      "value": "khade"
+    },
+    {
+      "key": "रहिए",
+      "type": "string",
+      "value": "rahiye"
+    },
+    {
+      "key": "सुखशांत",
+      "type": "string",
+      "value": "sukhshant"
+    },
+    {
+      "key": "मंगतरामा",
+      "type": "string",
+      "value": "mangatrama"
+    },
+    {
+      "key": "मना",
+      "type": "string",
+      "value": "mana"
+    },
+    {
+      "key": "आपस",
+      "type": "string",
+      "value": "aapas"
+    },
+    {
+      "key": "मामला",
+      "type": "string",
+      "value": "mamla"
+    },
+    {
+      "key": "तूने",
+      "type": "string",
+      "value": "tune"
+    },
+    {
+      "key": "कब्ज़ा",
+      "type": "string",
+      "value": "kabza"
+    },
+    {
+      "key": "छोड़ा",
+      "type": "string",
+      "value": "chhoda"
+    },
+    {
+      "key": "बुरा",
+      "type": "string",
+      "value": "bura"
+    },
+    {
+      "key": "ताव",
+      "type": "string",
+      "value": "tav"
+    },
+    {
+      "key": "उन्होंने",
+      "type": "string",
+      "value": "unhonne"
+    },
+    {
+      "key": "झाँसे",
+      "type": "string",
+      "value": "jhanse"
+    },
+    {
+      "key": "मंगतया",
+      "type": "string",
+      "value": "mangatya"
+    },
+    {
+      "key": "शुरू",
+      "type": "string",
+      "value": "shuru"
+    },
+    {
+      "key": "तमाशा",
+      "type": "string",
+      "value": "tamasha"
+    },
+    {
+      "key": "ओफ्फो",
+      "type": "string",
+      "value": "ophpho"
+    },
+    {
+      "key": "अस्पष्ट",
+      "type": "string",
+      "value": "aspasht"
+    },
+    {
+      "key": "संवाद",
+      "type": "string",
+      "value": "sanvad"
+    },
+    {
+      "key": "चार",
+      "type": "string",
+      "value": "char"
+    },
+    {
+      "key": "सिलाइयाँ",
+      "type": "string",
+      "value": "silaiyan"
+    },
+    {
+      "key": "देर",
+      "type": "string",
+      "value": "der"
+    },
+    {
+      "key": "उधेड़ने",
+      "type": "string",
+      "value": "udhedne"
+    },
+    {
+      "key": "मिनट",
+      "type": "string",
+      "value": "minat"
+    },
+    {
+      "key": "बर्तन",
+      "type": "string",
+      "value": "bartan"
+    },
+    {
+      "key": "रखने",
+      "type": "string",
+      "value": "rakhne"
+    },
+    {
+      "key": "बिटिया",
+      "type": "string",
+      "value": "bitiya"
+    },
+    {
+      "key": "देखना",
+      "type": "string",
+      "value": "dekhna"
+    },
+    {
+      "key": "उदासी",
+      "type": "string",
+      "value": "udasi"
+    },
+    {
+      "key": "बाबूजी",
+      "type": "string",
+      "value": "babuji"
+    },
+    {
+      "key": "जीवनभर",
+      "type": "string",
+      "value": "jivanbhar"
+    },
+    {
+      "key": "संबंध",
+      "type": "string",
+      "value": "sambandh"
+    },
+    {
+      "key": "तीला",
+      "type": "string",
+      "value": "tila"
+    },
+    {
+      "key": "तोड़ते",
+      "type": "string",
+      "value": "todte"
+    },
+    {
+      "key": "रिश्ते",
+      "type": "string",
+      "value": "rishte"
+    },
+    {
+      "key": "टूटते",
+      "type": "string",
+      "value": "tutte"
+    },
+    {
+      "key": "जाती",
+      "type": "string",
+      "value": "jati"
+    },
+    {
+      "key": "संभाल",
+      "type": "string",
+      "value": "sambhal"
+    },
+    {
+      "key": "हमें",
+      "type": "string",
+      "value": "hamein"
+    },
+    {
+      "key": "कट",
+      "type": "string",
+      "value": "kat"
+    },
+    {
+      "key": "जैसेतैसे",
+      "type": "string",
+      "value": "jaisetaise"
+    },
+    {
+      "key": "वक़्त",
+      "type": "string",
+      "value": "vakt"
+    },
+    {
+      "key": "निबाह",
+      "type": "string",
+      "value": "nibah"
+    },
+    {
+      "key": "वालों",
+      "type": "string",
+      "value": "valon"
+    },
+    {
+      "key": "गंदी",
+      "type": "string",
+      "value": "gandi"
+    },
+    {
+      "key": "नज़रों",
+      "type": "string",
+      "value": "nazron"
+    },
+    {
+      "key": "बचाएगा",
+      "type": "string",
+      "value": "bachayega"
+    },
+    {
+      "key": "पराए",
+      "type": "string",
+      "value": "paraye"
+    },
+    {
+      "key": "वे",
+      "type": "string",
+      "value": "ve"
+    },
+    {
+      "key": "बिल्कुल",
+      "type": "string",
+      "value": "bilkul"
+    },
+    {
+      "key": "अकेली",
+      "type": "string",
+      "value": "akeli"
+    },
+    {
+      "key": "कहती",
+      "type": "string",
+      "value": "kehti"
+    },
+    {
+      "key": "तुम्हारा",
+      "type": "string",
+      "value": "tumhara"
+    },
+    {
+      "key": "इसी",
+      "type": "string",
+      "value": "isi"
+    },
+    {
+      "key": "रोती",
+      "type": "string",
+      "value": "roti"
+    },
+    {
+      "key": "कारनामा",
+      "type": "string",
+      "value": "karnama"
+    },
+    {
+      "key": "बता",
+      "type": "string",
+      "value": "bata"
+    },
+    {
+      "key": "दूँगी",
+      "type": "string",
+      "value": "dungi"
+    },
+    {
+      "key": "बताना",
+      "type": "string",
+      "value": "batana"
+    },
+    {
+      "key": "सौं",
+      "type": "string",
+      "value": "saun"
+    },
+    {
+      "key": "रहोगी",
+      "type": "string",
+      "value": "rahogi"
+    },
+    {
+      "key": "ज़रूर",
+      "type": "string",
+      "value": "zarur"
+    },
+    {
+      "key": "कहूँगी",
+      "type": "string",
+      "value": "kahungi"
+    },
+    {
+      "key": "पगली",
+      "type": "string",
+      "value": "pagli"
+    },
+    {
+      "key": "रो",
+      "type": "string",
+      "value": "ro"
+    },
+    {
+      "key": "बताया",
+      "type": "string",
+      "value": "bataya"
+    },
+    {
+      "key": "मरा",
+      "type": "string",
+      "value": "mara"
+    },
+    {
+      "key": "देखेगी",
+      "type": "string",
+      "value": "dekhegi"
+    },
+    {
+      "key": "रोना",
+      "type": "string",
+      "value": "rona"
+    },
+    {
+      "key": "झींगुरों",
+      "type": "string",
+      "value": "jhinguron"
+    },
+    {
+      "key": "चली",
+      "type": "string",
+      "value": "chali"
+    },
+    {
+      "key": "जैसे",
+      "type": "string",
+      "value": "jaise"
+    },
+    {
+      "key": "कहा",
+      "type": "string",
+      "value": "kaha"
+    },
+    {
+      "key": "मान",
+      "type": "string",
+      "value": "man"
+    },
+    {
+      "key": "औरतों",
+      "type": "string",
+      "value": "aurton"
+    },
+    {
+      "key": "अच्छाअच्छा",
+      "type": "string",
+      "value": "acchaaccha"
+    },
+    {
+      "key": "बाबा",
+      "type": "string",
+      "value": "baba"
+    },
+    {
+      "key": "ताने",
+      "type": "string",
+      "value": "tane"
+    },
+    {
+      "key": "हंह",
+      "type": "string",
+      "value": "hanh"
+    },
+    {
+      "key": "तुसी",
+      "type": "string",
+      "value": "tusi"
+    },
+    {
+      "key": "कहो",
+      "type": "string",
+      "value": "kaho"
+    },
+    {
+      "key": "बंदोबस्त",
+      "type": "string",
+      "value": "bandobast"
+    },
+    {
+      "key": "मुस्टंडिया",
+      "type": "string",
+      "value": "mustandiya"
+    },
+    {
+      "key": "झगड़ेफ़साद",
+      "type": "string",
+      "value": "jhagdefasad"
+    },
+    {
+      "key": "अलावा",
+      "type": "string",
+      "value": "alava"
+    },
+    {
+      "key": "संभलती",
+      "type": "string",
+      "value": "sambhalti"
+    },
+    {
+      "key": "ज़मीनवमीन",
+      "type": "string",
+      "value": "zaminvamin"
+    },
+    {
+      "key": "इतना",
+      "type": "string",
+      "value": "itna"
+    },
+    {
+      "key": "लड़झगड़",
+      "type": "string",
+      "value": "ladjhagad"
+    },
+    {
+      "key": "रामराम",
+      "type": "string",
+      "value": "ramram"
+    },
+    {
+      "key": "जानी",
+      "type": "string",
+      "value": "jani"
+    },
+    {
+      "key": "समझो",
+      "type": "string",
+      "value": "samjho"
+    },
+    {
+      "key": "सबको",
+      "type": "string",
+      "value": "sabko"
+    },
+    {
+      "key": "मुझमें",
+      "type": "string",
+      "value": "mujhmein"
+    },
+    {
+      "key": "दोष",
+      "type": "string",
+      "value": "dosh"
+    },
+    {
+      "key": "नज़र",
+      "type": "string",
+      "value": "nazar"
+    },
+    {
+      "key": "खेतों",
+      "type": "string",
+      "value": "kheton"
+    },
+    {
+      "key": "ढूँढूँगी",
+      "type": "string",
+      "value": "dhundhungi"
+    },
+    {
+      "key": "सकेगी",
+      "type": "string",
+      "value": "sakegi"
+    },
+    {
+      "key": "घुसने",
+      "type": "string",
+      "value": "ghusne"
+    },
+    {
+      "key": "देंगे",
+      "type": "string",
+      "value": "denge"
+    },
+    {
+      "key": "दौड़ने",
+      "type": "string",
+      "value": "daudne"
+    },
+    {
+      "key": "श्री",
+      "type": "string",
+      "value": "shri"
+    },
+    {
+      "key": "अकाल",
+      "type": "string",
+      "value": "akal"
+    },
+    {
+      "key": "रुक",
+      "type": "string",
+      "value": "ruk"
+    },
+    {
+      "key": "भागी",
+      "type": "string",
+      "value": "bhagi"
+    },
+    {
+      "key": "ओह",
+      "type": "string",
+      "value": "oh"
+    },
+    {
+      "key": "गल",
+      "type": "string",
+      "value": "gal"
+    },
+    {
+      "key": "दुपट्टा",
+      "type": "string",
+      "value": "dupatta"
+    },
+    {
+      "key": "बच्चियाँ",
+      "type": "string",
+      "value": "bacchiyan"
+    },
+    {
+      "key": "घूमतीं",
+      "type": "string",
+      "value": "ghumtin"
+    },
+    {
+      "key": "बच्ची",
+      "type": "string",
+      "value": "bacchi"
+    },
+    {
+      "key": "बताती",
+      "type": "string",
+      "value": "batati"
+    },
+    {
+      "key": "खलो",
+      "type": "string",
+      "value": "khalo"
+    },
+    {
+      "key": "बड़बड़",
+      "type": "string",
+      "value": "badbad"
+    },
+    {
+      "key": "लग",
+      "type": "string",
+      "value": "lag"
+    },
+    {
+      "key": "गुत्तपुट",
+      "type": "string",
+      "value": "guttput"
+    },
+    {
+      "key": "पकड़ा",
+      "type": "string",
+      "value": "pakda"
+    },
+    {
+      "key": "दूँगा",
+      "type": "string",
+      "value": "dunga"
+    },
+    {
+      "key": "हाय",
+      "type": "string",
+      "value": "hay"
+    },
+    {
+      "key": "दीजिए",
+      "type": "string",
+      "value": "dijiye"
+    },
+    {
+      "key": "दिल",
+      "type": "string",
+      "value": "dil"
+    },
+    {
+      "key": "बाल",
+      "type": "string",
+      "value": "bal"
+    },
+    {
+      "key": "काटने",
+      "type": "string",
+      "value": "katne"
+    },
+    {
+      "key": "कटवाने",
+      "type": "string",
+      "value": "katvane"
+    },
+    {
+      "key": "पापा",
+      "type": "string",
+      "value": "papa"
+    },
+    {
+      "key": "जीत",
+      "type": "string",
+      "value": "jit"
+    },
+    {
+      "key": "सकते",
+      "type": "string",
+      "value": "sakte"
+    },
+    {
+      "key": "जाऊँगा",
+      "type": "string",
+      "value": "jaunga"
+    },
+    {
+      "key": "वीर",
+      "type": "string",
+      "value": "vir"
+    },
+    {
+      "key": "लेने",
+      "type": "string",
+      "value": "lene"
+    },
+    {
+      "key": "स्टैंड",
+      "type": "string",
+      "value": "staind"
+    },
+    {
+      "key": "समझने",
+      "type": "string",
+      "value": "samajhne"
+    },
+    {
+      "key": "आइयो",
+      "type": "string",
+      "value": "aaiyo"
+    },
+    {
+      "key": "खुशनुमा",
+      "type": "string",
+      "value": "khushnuma"
+    },
+    {
+      "key": "भगवान",
+      "type": "string",
+      "value": "bhagvan"
+    },
+    {
+      "key": "बढ़िया",
+      "type": "string",
+      "value": "badhiya"
+    },
+    {
+      "key": "यार",
+      "type": "string",
+      "value": "yar"
+    },
+    {
+      "key": "ए",
+      "type": "string",
+      "value": "e"
+    },
+    {
+      "key": "शरन",
+      "type": "string",
+      "value": "sharan"
+    },
+    {
+      "key": "कैसा",
+      "type": "string",
+      "value": "kaisa"
+    },
+    {
+      "key": "मुआह्ह",
+      "type": "string",
+      "value": "muaahh"
+    },
+    {
+      "key": "सिंहारा",
+      "type": "string",
+      "value": "sinhara"
+    },
+    {
+      "key": "हाल",
+      "type": "string",
+      "value": "hal"
+    },
+    {
+      "key": "फर्स्ट",
+      "type": "string",
+      "value": "pharst"
+    },
+    {
+      "key": "क्लास",
+      "type": "string",
+      "value": "klas"
+    },
+    {
+      "key": "खेती",
+      "type": "string",
+      "value": "kheti"
+    },
+    {
+      "key": "जट्टा",
+      "type": "string",
+      "value": "jatta"
+    },
+    {
+      "key": "बीजवीज",
+      "type": "string",
+      "value": "bijvij"
+    },
+    {
+      "key": "सुमी",
+      "type": "string",
+      "value": "sumi"
+    },
+    {
+      "key": "चंद",
+      "type": "string",
+      "value": "chand"
+    },
+    {
+      "key": "पैर",
+      "type": "string",
+      "value": "pair"
+    },
+    {
+      "key": "चोट",
+      "type": "string",
+      "value": "chot"
+    },
+    {
+      "key": "ट्रैक",
+      "type": "string",
+      "value": "traik"
+    },
+    {
+      "key": "सूट",
+      "type": "string",
+      "value": "sut"
+    },
+    {
+      "key": "पहन",
+      "type": "string",
+      "value": "pahan"
+    },
+    {
+      "key": "भागियो",
+      "type": "string",
+      "value": "bhagiyo"
+    },
+    {
+      "key": "सुबह",
+      "type": "string",
+      "value": "subeh"
+    },
+    {
+      "key": "रुका",
+      "type": "string",
+      "value": "ruka"
+    },
+    {
+      "key": "कामकाज",
+      "type": "string",
+      "value": "kamkaj"
+    },
+    {
+      "key": "आपके",
+      "type": "string",
+      "value": "aapke"
+    },
+    {
+      "key": "प्यार",
+      "type": "string",
+      "value": "pyar"
+    },
+    {
+      "key": "आती",
+      "type": "string",
+      "value": "aati"
+    },
+    {
+      "key": "किस्सों",
+      "type": "string",
+      "value": "kisson"
+    },
+    {
+      "key": "पोटली",
+      "type": "string",
+      "value": "potli"
+    },
+    {
+      "key": "भरकर",
+      "type": "string",
+      "value": "bharkar"
+    },
+    {
+      "key": "लाया",
+      "type": "string",
+      "value": "laya"
+    },
+    {
+      "key": "दोस्त",
+      "type": "string",
+      "value": "dost"
+    },
+    {
+      "key": "गुरुशरण",
+      "type": "string",
+      "value": "gurushran"
+    },
+    {
+      "key": "शाम",
+      "type": "string",
+      "value": "sham"
+    },
+    {
+      "key": "पेट",
+      "type": "string",
+      "value": "pet"
+    },
+    {
+      "key": "फटा",
+      "type": "string",
+      "value": "phata"
+    },
+    {
+      "key": "अकेले",
+      "type": "string",
+      "value": "akele"
+    },
+    {
+      "key": "हज़म",
+      "type": "string",
+      "value": "hazam"
+    },
+    {
+      "key": "साँस",
+      "type": "string",
+      "value": "sans"
+    },
+    {
+      "key": "इसके",
+      "type": "string",
+      "value": "iske"
+    },
+    {
+      "key": "लस्सीवस्सी",
+      "type": "string",
+      "value": "lassivassi"
+    },
+    {
+      "key": "टिल्लू",
+      "type": "string",
+      "value": "tillu"
+    },
+    {
+      "key": "आधा",
+      "type": "string",
+      "value": "aadha"
+    },
+    {
+      "key": "गिलास",
+      "type": "string",
+      "value": "gilas"
+    },
+    {
+      "key": "लस्सी",
+      "type": "string",
+      "value": "lassi"
+    },
+    {
+      "key": "आईं",
+      "type": "string",
+      "value": "aayin"
+    },
+    {
+      "key": "छेती",
+      "type": "string",
+      "value": "chheti"
+    },
+    {
+      "key": "करीं",
+      "type": "string",
+      "value": "karin"
+    },
+    {
+      "key": "होंगी",
+      "type": "string",
+      "value": "hongi"
+    },
+    {
+      "key": "देखो",
+      "type": "string",
+      "value": "dekho"
+    },
+    {
+      "key": "पगड़ी",
+      "type": "string",
+      "value": "pagdi"
+    },
+    {
+      "key": "वाहवाह",
+      "type": "string",
+      "value": "vahvah"
+    },
+    {
+      "key": "रंग",
+      "type": "string",
+      "value": "rang"
+    },
+    {
+      "key": "जवान",
+      "type": "string",
+      "value": "javan"
+    },
+    {
+      "key": "लगेंगे",
+      "type": "string",
+      "value": "lagenge"
+    },
+    {
+      "key": "साल",
+      "type": "string",
+      "value": "sal"
+    },
+    {
+      "key": "जूते",
+      "type": "string",
+      "value": "jute"
+    },
+    {
+      "key": "मिलते",
+      "type": "string",
+      "value": "milte"
+    },
+    {
+      "key": "ठीकठाक",
+      "type": "string",
+      "value": "thikthak"
+    },
+    {
+      "key": "इकट्ठे",
+      "type": "string",
+      "value": "ikatthe"
+    },
+    {
+      "key": "लगाएँगे",
+      "type": "string",
+      "value": "lagayenge"
+    },
+    {
+      "key": "मज़े",
+      "type": "string",
+      "value": "maze"
+    },
+    {
+      "key": "उसने",
+      "type": "string",
+      "value": "usne"
+    },
+    {
+      "key": "मिलना",
+      "type": "string",
+      "value": "milna"
+    },
+    {
+      "key": "मिले",
+      "type": "string",
+      "value": "mile"
+    },
+    {
+      "key": "अरसा",
+      "type": "string",
+      "value": "arsa"
+    },
+    {
+      "key": "कुचरूमुचरू",
+      "type": "string",
+      "value": "kuchrumuchru"
+    },
+    {
+      "key": "शायद",
+      "type": "string",
+      "value": "shayad"
+    },
+    {
+      "key": "जगदेव",
+      "type": "string",
+      "value": "jagdev"
+    },
+    {
+      "key": "आएगा",
+      "type": "string",
+      "value": "aayega"
+    },
+    {
+      "key": "उन",
+      "type": "string",
+      "value": "un"
+    },
+    {
+      "key": "मिल",
+      "type": "string",
+      "value": "mil"
+    },
+    {
+      "key": "मिलता",
+      "type": "string",
+      "value": "milta"
+    },
+    {
+      "key": "महफ़िल",
+      "type": "string",
+      "value": "mehfil"
+    },
+    {
+      "key": "पक्षी",
+      "type": "string",
+      "value": "pakshi"
+    },
+    {
+      "key": "पहनिए",
+      "type": "string",
+      "value": "pehniye"
+    },
+    {
+      "key": "ख़बर",
+      "type": "string",
+      "value": "khabar"
+    },
+    {
+      "key": "भागा",
+      "type": "string",
+      "value": "bhaga"
+    },
+    {
+      "key": "मज़ा",
+      "type": "string",
+      "value": "maza"
+    },
+    {
+      "key": "जीता",
+      "type": "string",
+      "value": "jita"
+    },
+    {
+      "key": "सुंदर",
+      "type": "string",
+      "value": "sundar"
+    },
+    {
+      "key": "कपड़ों",
+      "type": "string",
+      "value": "kapdon"
+    },
+    {
+      "key": "सीधा",
+      "type": "string",
+      "value": "sidha"
+    },
+    {
+      "key": "दुबले",
+      "type": "string",
+      "value": "duble"
+    },
+    {
+      "key": "खातेपीते",
+      "type": "string",
+      "value": "khatepite"
+    },
+    {
+      "key": "समझी",
+      "type": "string",
+      "value": "samjhi"
+    },
+    {
+      "key": "झगड़ा",
+      "type": "string",
+      "value": "jhagda"
+    },
+    {
+      "key": "करेगी",
+      "type": "string",
+      "value": "karegi"
+    },
+    {
+      "key": "करूँगी",
+      "type": "string",
+      "value": "karungi"
+    },
+    {
+      "key": "इन्होंने",
+      "type": "string",
+      "value": "inhonne"
+    },
+    {
+      "key": "बार",
+      "type": "string",
+      "value": "bar"
+    },
+    {
+      "key": "पाया",
+      "type": "string",
+      "value": "paya"
+    },
+    {
+      "key": "बुलाया",
+      "type": "string",
+      "value": "bulaya"
+    },
+    {
+      "key": "करूँ",
+      "type": "string",
+      "value": "karun"
+    },
+    {
+      "key": "मसरूफ़",
+      "type": "string",
+      "value": "masruf"
+    },
+    {
+      "key": "कमरे",
+      "type": "string",
+      "value": "kamre"
+    },
+    {
+      "key": "मिला",
+      "type": "string",
+      "value": "mila"
+    },
+    {
+      "key": "सरदारनी",
+      "type": "string",
+      "value": "sardarni"
+    },
+    {
+      "key": "लड़ेगी",
+      "type": "string",
+      "value": "ladegi"
+    },
+    {
+      "key": "देते",
+      "type": "string",
+      "value": "dete"
+    },
+    {
+      "key": "भाईबहन",
+      "type": "string",
+      "value": "bhaibahan"
+    },
+    {
+      "key": "वापस",
+      "type": "string",
+      "value": "vapas"
+    },
+    {
+      "key": "देता",
+      "type": "string",
+      "value": "deta"
+    },
+    {
+      "key": "किस",
+      "type": "string",
+      "value": "kis"
+    },
+    {
+      "key": "जन्म",
+      "type": "string",
+      "value": "janm"
+    },
+    {
+      "key": "दुश्मनी",
+      "type": "string",
+      "value": "dushmani"
+    },
+    {
+      "key": "बैठा",
+      "type": "string",
+      "value": "baitha"
+    },
+    {
+      "key": "डेरे",
+      "type": "string",
+      "value": "dere"
+    },
+    {
+      "key": "गप्पे",
+      "type": "string",
+      "value": "gappe"
+    },
+    {
+      "key": "भर",
+      "type": "string",
+      "value": "bhar"
+    },
+    {
+      "key": "पूछ",
+      "type": "string",
+      "value": "puchh"
+    },
+    {
+      "key": "बोतल",
+      "type": "string",
+      "value": "botal"
+    },
+    {
+      "key": "बनावटी",
+      "type": "string",
+      "value": "banavti"
+    },
+    {
+      "key": "हँसी",
+      "type": "string",
+      "value": "hansi"
+    },
+    {
+      "key": "पीता",
+      "type": "string",
+      "value": "pita"
+    },
+    {
+      "key": "कनरसिया",
+      "type": "string",
+      "value": "kanarsiya"
+    },
+    {
+      "key": "जहाँ",
+      "type": "string",
+      "value": "jahan"
+    },
+    {
+      "key": "बैठी",
+      "type": "string",
+      "value": "baithi"
+    },
+    {
+      "key": "खाना",
+      "type": "string",
+      "value": "khana"
+    },
+    {
+      "key": "पानी",
+      "type": "string",
+      "value": "pani"
+    },
+    {
+      "key": "रख",
+      "type": "string",
+      "value": "rakh"
+    },
+    {
+      "key": "मूली",
+      "type": "string",
+      "value": "muli"
+    },
+    {
+      "key": "आलू",
+      "type": "string",
+      "value": "aalu"
+    },
+    {
+      "key": "सब्ज़ी",
+      "type": "string",
+      "value": "sabzi"
+    },
+    {
+      "key": "वाह",
+      "type": "string",
+      "value": "vah"
+    },
+    {
+      "key": "खाएँगे",
+      "type": "string",
+      "value": "khayenge"
+    },
+    {
+      "key": "जनाब",
+      "type": "string",
+      "value": "janab"
+    },
+    {
+      "key": "बोली",
+      "type": "string",
+      "value": "boli"
+    },
+    {
+      "key": "पंजाबी",
+      "type": "string",
+      "value": "panjabi"
+    }
+  ]
+}

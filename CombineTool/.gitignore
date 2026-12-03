@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments (Render builds its own from requirements.txt)
+.venv/
+.venv-*/
+venv/
+env/
+
+# Secrets: R2 keys go in Render's Environment settings, never in git
+.env
+.env.*
+!.env.example
+
+# The old standalone Roman-Tool project (its own git repo); its code now lives in romanizer/
+Roman-Tool/
+
+# Dictionaries: data/dictionaries/pa.json and hi.json ARE committed so the
+# deployed app starts with your words. Only temporary save files are ignored.
+data/**/*.tmp
+*.tmp
+
+# Legacy single dictionary; its words are already in data/dictionaries/pa.json
+dictionary.json
+
+# Reports and editor/OS clutter
+import_report.csv
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
